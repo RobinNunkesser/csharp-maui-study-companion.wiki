@@ -1,0 +1,348 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   xmlns:dc="http://purl.org/dc/elements/1.1/"
+   xmlns:cc="http://creativecommons.org/ns#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:svg="http://www.w3.org/2000/svg"
+   xmlns="http://www.w3.org/2000/svg"
+   viewBox="0 0 426.66666 757.33331"
+   height="757.33331"
+   width="426.66666"
+   xml:space="preserve"
+   id="svg2"
+   version="1.1">
+  <metadata
+     id="metadata8">
+    <rdf:RDF>
+      <cc:Work
+         rdf:about="">
+        <dc:format>image/svg+xml</dc:format>
+        <dc:type
+           rdf:resource="http://purl.org/dc/dcmitype/StillImage" />
+      </cc:Work>
+    </rdf:RDF>
+  </metadata>
+  <defs
+     id="defs6">
+    <clipPath
+       id="clipPath22"
+       clipPathUnits="userSpaceOnUse">
+      <path
+         id="path20"
+         clip-rule="evenodd"
+         d="M 0,0 H 1280 V 2272 H 0 Z" />
+    </clipPath>
+  </defs>
+  <g
+     transform="matrix(0.33333333,0,0,0.33333333,0,1.56e-5)"
+     id="g10">
+    <g
+       transform="scale(4)"
+       id="g12">
+      <path
+         id="path14"
+         style="fill:#ffffff;fill-opacity:1;fill-rule:nonzero;stroke:none"
+         d="M 0,0 H 320 V 568 H 0 Z" />
+    </g>
+    <g
+       id="g16">
+      <g
+         clip-path="url(#clipPath22)"
+         id="g18">
+        <g
+           transform="matrix(4,0,0,4,0,-4)"
+           id="g24">
+          <path
+             id="path26"
+             style="fill:#f4f5f7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             d="M 0,0 H 320 V 65 H 0 Z" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,638,56)"
+           id="g28">
+          <text
+             id="text32"
+             style="font-variant:normal;font-weight:900;font-size:12px;font-family:Avenir;-inkscape-font-specification:Avenir-Heavy;writing-mode:lr-tb;fill:#383b41;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-16.383999)"><tspan
+               id="tspan30"
+               y="0"
+               x="0 7.3039999 14.608 18.360001 25.664">12:34</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1260,28)"
+           id="g34">
+          <path
+             id="path36"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,4 V 0 Z" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1212,20)"
+           id="g38">
+          <path
+             id="path40"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="m 10,0 c 0.692196,0 1,0.29847685 1,1 v 6 c 0,0.7015233 -0.307804,1 -1,1 H 1 C 0.30780423,8 0,7.7015233 0,7 V 1 C 0,0.29847685 0.30780423,0 1,0 Z" />
+          <path
+             id="path42"
+             style="fill:#383b41;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             d="M 5.4545455,0 C 5.8321066,0 6,0.29847685 6,1 V 7 C 6,7.7015233 5.8321066,8 5.4545455,8 H 0.54545456 C 0.16789322,8 0,7.7015233 0,7 V 1 C 0,0.29847685 0.16789322,0 0.54545456,0 Z" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,44,20)"
+           id="g44">
+          <path
+             id="path46"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 1,0 V 8" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,28,32)"
+           id="g48">
+          <path
+             id="path50"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 1,0 V 5" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,12,44)"
+           id="g52">
+          <path
+             id="path54"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 1,0 V 2" />
+        </g>
+        <g
+           transform="matrix(2.8284271,2.8284271,-2.8284271,2.8284271,96.769531,4.7695313)"
+           id="g56">
+          <path
+             id="path58"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 9.1692514,0 C 4.1052136,0 0,4.1052136 0,9.1692514" />
+        </g>
+        <g
+           transform="matrix(2.8284271,2.8284271,-2.8284271,2.8284271,96.769531,25.517578)"
+           id="g60">
+          <path
+             id="path62"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 5.5015512,0 C 2.4631283,0 0,2.4631283 0,5.5015512" />
+        </g>
+        <g
+           transform="matrix(2.8284271,2.8284271,-2.8284271,2.8284271,96.769531,46.265625)"
+           id="g64">
+          <path
+             id="path66"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 1.8338503,0 C 0.82104278,0 0,0.82104278 0,1.8338503" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,641.27197,184)"
+           id="g68">
+          <text
+             id="text72"
+             style="font-variant:normal;font-weight:900;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Heavy;writing-mode:lr-tb;fill:#383b41;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-30.247999)"><tspan
+               id="tspan70"
+               y="0"
+               x="0 9.184 15.408 24 30.24 34.400002 41.504002 47.743999 51.903999">Statistik</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,108,184)"
+           id="g74" />
+        <g
+           transform="matrix(0,4,-4,0,56,140)"
+           id="g76">
+          <path
+             id="path78"
+             style="fill:none;stroke:#383b41;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,0 6,6 12,0" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,0,250)"
+           id="g80">
+          <path
+             id="path82"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 320" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,250)"
+           id="g84">
+          <path
+             id="path86"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,438)"
+           id="g88">
+          <path
+             id="path90"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,368)"
+           id="g92">
+          <text
+             id="text96"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#2d2f30;fill-opacity:1;fill-rule:nonzero;stroke:none"><tspan
+               id="tspan94"
+               y="0"
+               x="0 10.08 18.976 27.280001 32.608002 42.383999 51.279999 55.119999 60.448002 69.344002 74.671997 83.568001 87.727997 96.624001 101.952 110.256 120.032 128.92799">Bearbeitete Fragen</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1152,368)"
+           id="g98" />
+        <g
+           transform="matrix(4,0,0,4,1248,368)"
+           id="g100">
+          <text
+             id="text104"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#a5adbb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-16.639999)"><tspan
+               id="tspan102"
+               y="0"
+               x="0 8.3199997">10</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,438)"
+           id="g106">
+          <path
+             id="path108"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,626)"
+           id="g110">
+          <path
+             id="path112"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,556)"
+           id="g114">
+          <text
+             id="text118"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#2d2f30;fill-opacity:1;fill-rule:nonzero;stroke:none"><tspan
+               id="tspan116"
+               y="0"
+               x="0 9.4879999 13.328 21.024 29.92 35.264 39.104 48.880001 53.040001 62.816002 71.711998 80.015999 88.912003 94.239998 105.504 115.008 120.336 125.664 134.56">Richtig beantwortet</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1152,556)"
+           id="g120" />
+        <g
+           transform="matrix(4,0,0,4,1248,556)"
+           id="g122">
+          <text
+             id="text126"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#a5adbb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-8.3199997)"><tspan
+               id="tspan124"
+               y="0"
+               x="0">7</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,626)"
+           id="g128">
+          <path
+             id="path130"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,814)"
+           id="g132">
+          <path
+             id="path134"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,744)"
+           id="g136">
+          <text
+             id="text140"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#2d2f30;fill-opacity:1;fill-rule:nonzero;stroke:none"><tspan
+               id="tspan138"
+               y="0"
+               x="0 8.8959999 17.200001 21.039999 27.855999 35.551998 44.448002 48.608002 58.383999 67.279999 75.584 84.480003 89.807999 101.072 110.576 115.904 121.232 130.12801">Falsch beantwortet</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1152,744)"
+           id="g142" />
+        <g
+           transform="matrix(4,0,0,4,1248,744)"
+           id="g144">
+          <text
+             id="text148"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#a5adbb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-8.3199997)"><tspan
+               id="tspan146"
+               y="0"
+               x="0">1</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,814)"
+           id="g150">
+          <path
+             id="path152"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,1002)"
+           id="g154">
+          <path
+             id="path156"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 304" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,64,932)"
+           id="g158">
+          <text
+             id="text162"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#2d2f30;fill-opacity:1;fill-rule:nonzero;stroke:none"><tspan
+               id="tspan160"
+               y="0"
+               x="0 10.944 20.719999 29.615999 34.944 41.759998 51.535999 56.863998 65.760002 74.655998 84.431999 93.328003">Übersprungen</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,1152,932)"
+           id="g164" />
+        <g
+           transform="matrix(4,0,0,4,1248,932)"
+           id="g166">
+          <text
+             id="text170"
+             style="font-variant:normal;font-weight:300;font-size:16px;font-family:Avenir;-inkscape-font-specification:Avenir-Light;writing-mode:lr-tb;fill:#a5adbb;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             transform="translate(-8.3199997)"><tspan
+               id="tspan168"
+               y="0"
+               x="0">2</tspan></text>
+        </g>
+        <g
+           transform="matrix(4,0,0,4,0,2080)"
+           id="g172">
+          <path
+             id="path174"
+             style="fill:#f4f5f7;fill-opacity:1;fill-rule:nonzero;stroke:none"
+             d="M 0,0 H 320 V 48 H 0 Z" />
+        </g>
+        <g
+           transform="matrix(4,0,0,4,0,2078)"
+           id="g176">
+          <path
+             id="path178"
+             style="fill:none;stroke:#c1c7d0;stroke-width:1;stroke-linecap:butt;stroke-linejoin:miter;stroke-miterlimit:10;stroke-dasharray:none;stroke-opacity:1"
+             d="M 0,1 H 320" />
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

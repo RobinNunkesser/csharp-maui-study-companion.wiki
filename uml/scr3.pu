@@ -1,0 +1,25 @@
+@startsalt
+title Quiz <&info>
+header SCR03
+footer Low-fi prototype (wireframe)
+{+
+{
+    .
+    .
+    .
+    .
+    .
+    === Fragetext
+    .
+    .
+    .
+    .
+    .
+    [Falsch] | [ Wahr ]
+    [Überspringen] | *
+}
+{/ Kurse | Mensa | <b> Quiz | Profs | <&cog> }
+}
+
+@endsalt
+

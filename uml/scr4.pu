@@ -1,0 +1,26 @@
+@startsalt
+title Professoren
+header SCR04
+footer Low-fi prototype (wireframe)
+{+
+{
+    .
+    "Name" | <&magnifying-glass>
+    Prof. Dr. Bernasconi | <&chevron-right>
+    Mobile Computing | .
+    ----
+    Prof. Dr. Moriarty | <&chevron-right>
+    Mathematik | .
+    .
+    .
+    .
+    .
+    .
+    .
+    .    
+}
+{/ Kurse | Mensa | Quiz | <b> Profs | <&cog> }
+}
+
+@endsalt
+

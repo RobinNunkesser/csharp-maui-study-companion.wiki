@@ -1,0 +1,22 @@
+@startuml
+
+actor :AC01 Studierender: as AC01
+actor :AC02 Dozent: as AC02
+actor :AC03 Mitarbeiter: as AC03
+
+package "Apps" as PAC01 {
+  component [SYS01 iOS App] as SYS03
+  component [SYS02 Android App] as SYS04
+  component [SYS03 macOS App] as SYS07
+  component [SYS04 Windows App] as SYS08
+}
+
+package "External Backend I" as PAC03 {
+  component [EXT01 Mensa Server] as SYS05
+}
+ 
+AC01 -- PAC01
+AC02 -- PAC01
+AC03 -- PAC01
+PAC01 ..> PAC03 : REST/JSON
+@enduml

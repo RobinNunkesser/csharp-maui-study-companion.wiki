@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="283px" preserveAspectRatio="none" style="width:253px;height:283px;background:#FFFFFF;" version="1.1" viewBox="0 0 253 283" width="253px" zoomAndPan="magnify"><defs/><g><ellipse cx="126.5" cy="20" fill="#222222" rx="10" ry="10" style="stroke:#222222;stroke-width:1.0;"/><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="156" x="48.5" y="50"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="136" x="58.5" y="69.2402">Quizfrage wird angezeigt</text><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="231" x="11" y="146"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="211" x="21" y="165.2402">Nutzer möchte Quizfrage überspringen</text><rect fill="#F1F1F1" height="32" rx="12.5" ry="12.5" style="stroke:#181818;stroke-width:0.5;" width="189" x="32" y="198"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="169" x="42" y="217.2402">Neue Quizfrage wird angezeigt</text><polygon fill="#F1F1F1" points="126.5,102,126.5,102,138.5,114,126.5,126,126.5,126,114.5,114,126.5,102" style="stroke:#181818;stroke-width:0.5;"/><ellipse cx="171.5" cy="114" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;fill:none;"/><ellipse cx="171.5" cy="114" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><ellipse cx="126.5" cy="261" rx="11" ry="11" style="stroke:#222222;stroke-width:1.0;fill:none;"/><ellipse cx="126.5" cy="261" fill="#222222" rx="6" ry="6" style="stroke:#111111;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="126.5" x2="126.5" y1="30" y2="50"/><polygon fill="#181818" points="122.5,40,126.5,50,130.5,40,126.5,44" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="126.5" x2="126.5" y1="178" y2="198"/><polygon fill="#181818" points="122.5,188,126.5,198,130.5,188,126.5,192" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="126.5" x2="126.5" y1="126" y2="146"/><polygon fill="#181818" points="122.5,136,126.5,146,130.5,136,126.5,140" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="138.5" x2="160.5" y1="114" y2="114"/><polygon fill="#181818" points="150.5,110,160.5,114,150.5,118,154.5,114" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="126.5" x2="126.5" y1="230" y2="250"/><polygon fill="#181818" points="122.5,240,126.5,250,130.5,240,126.5,244" style="stroke:#181818;stroke-width:1.0;"/><line style="stroke:#181818;stroke-width:1.0;" x1="126.5" x2="126.5" y1="82" y2="102"/><polygon fill="#181818" points="122.5,92,126.5,102,130.5,92,126.5,96" style="stroke:#181818;stroke-width:1.0;"/><!--MD5=[e883ce8b20727208787ce9d19e393d66]
+@startuml
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+start
+:Quizfrage wird angezeigt;
+if () then
+stop
+else
+:Nutzer möchte Quizfrage überspringen;
+:Neue Quizfrage wird angezeigt;
+endif
+stop
+@enduml
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

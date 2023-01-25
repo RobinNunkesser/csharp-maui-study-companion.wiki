@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="734px" preserveAspectRatio="none" style="width:770px;height:734px;background:#FFFFFF;" version="1.1" viewBox="0 0 770 734" width="770px" zoomAndPan="magnify"><defs/><g><!--MD5=[33547aab9a37fff93e77e1ef2ce5d818]
+cluster Ports--><g id="cluster_Ports"><path d="M8.5,248 L40.5,248 A3.75,3.75 0 0 1 43,250.5 L50,266 L582.5,266 A2.5,2.5 0 0 1 585,268.5 L585,724.5 A2.5,2.5 0 0 1 582.5,727 L8.5,727 A2.5,2.5 0 0 1 6,724.5 L6,250.5 A2.5,2.5 0 0 1 8.5,248 " style="stroke:#000000;stroke-width:1.5;fill:none;"/><line style="stroke:#000000;stroke-width:1.5;fill:none;" x1="6" x2="50" y1="266" y2="266"/><text fill="#000000" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="31" x="10" y="259.2402">Ports</text></g><!--MD5=[aedc30b8666742a3000193d7e0a0b93e]
+cluster Adapters--><g id="cluster_Adapters"><path d="M611.5,278 L665.5,278 A3.75,3.75 0 0 1 668,280.5 L675,296 L760.5,296 A2.5,2.5 0 0 1 763,298.5 L763,392.5 A2.5,2.5 0 0 1 760.5,395 L611.5,395 A2.5,2.5 0 0 1 609,392.5 L609,280.5 A2.5,2.5 0 0 1 611.5,278 " style="stroke:#000000;stroke-width:1.5;fill:none;"/><line style="stroke:#000000;stroke-width:1.5;fill:none;" x1="609" x2="675" y1="296" y2="296"/><text fill="#000000" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="53" x="613" y="289.2402">Adapters</text></g><!--MD5=[81c1678f3b146417d42d9549aee5a5c0]
+class DataSource--><g id="elem_DataSource"><rect codeLine="3" fill="#F1F1F1" height="70" id="DataSource" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="159" x="409.5" y="309"/><ellipse cx="423.5" cy="324" fill="#B1B1B1" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M421.0078,321.2754 L421.0078,319.752 L426.2168,319.752 L426.2168,321.2754 L424.4766,321.2754 L424.4766,326.9766 L426.2168,326.9766 L426.2168,328.5 L421.0078,328.5 L421.0078,326.9766 L422.748,326.9766 L422.748,321.2754 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="65" x="436.5" y="327.2402">DataSource</text><rect fill="#FFFFFF" height="14" style="stroke:#000000;stroke-width:1.0;stroke-dasharray:2.0,2.0;" width="62" x="509.5" y="306"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="60" x="510.5" y="316.2402">TId, TEntity</text><line style="stroke:#181818;stroke-width:0.5;" x1="410.5" x2="567.5" y1="339" y2="339"/><line style="stroke:#181818;stroke-width:0.5;" x1="410.5" x2="567.5" y1="347" y2="347"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="124" x="415.5" y="360.2402">TEntity Retrieve(TId id)</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="114" x="415.5" y="372.2402">TEntity[] RetrieveAll()</text></g><!--MD5=[7c3e68289a8e329631c6c10cfbe8cbc8]
+class Additives--><g id="elem_Additives"><rect codeLine="8" fill="#F1F1F1" height="242" id="Additives" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="109" x="22.5" y="469"/><ellipse cx="36.5" cy="486" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M38.334,490.248 Q37.9238,490.459 37.4727,490.5645 Q37.0215,490.6699 36.5234,490.6699 Q34.7539,490.6699 33.8223,489.5039 Q32.8906,488.3379 32.8906,486.1348 Q32.8906,483.9258 33.8223,482.7598 Q34.7539,481.5938 36.5234,481.5938 Q37.0215,481.5938 37.4785,481.6992 Q37.9355,481.8047 38.334,482.0156 L38.334,483.9375 Q37.8887,483.5273 37.4697,483.3369 Q37.0508,483.1465 36.6055,483.1465 Q35.6563,483.1465 35.1729,483.8994 Q34.6895,484.6523 34.6895,486.1348 Q34.6895,487.6113 35.1729,488.3643 Q35.6563,489.1172 36.6055,489.1172 Q37.0508,489.1172 37.4697,488.9268 Q37.8887,488.7363 38.334,488.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="83" x="47.5" y="483.2402">«enumeration»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="50" x="64" y="495.2402">Additives</text><line style="stroke:#181818;stroke-width:0.5;" x1="23.5" x2="130.5" y1="503" y2="503"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="30" x="28.5" y="516.2402">None</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="75" x="28.5" y="528.2402">FoodColoring</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="74" x="28.5" y="540.2402">Preservatives</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="28.5" y="552.2402">Antioxidants</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="87" x="28.5" y="564.2402">FlavorEnhancer</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="59" x="28.5" y="576.2402">Phosphate</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="28.5" y="588.2402">Sulphureted</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="38" x="28.5" y="600.2402">Waxed</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="51" x="28.5" y="612.2402">Blackend</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="59" x="28.5" y="624.2402">Sweetener</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="79" x="28.5" y="636.2402">Phenylalanine</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="42" x="28.5" y="648.2402">Taurine</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="96" x="28.5" y="660.2402">NitritePicklingSalt</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="63" x="28.5" y="672.2402">Caffeinated</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="43" x="28.5" y="684.2402">Quinine</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="61" x="28.5" y="696.2402">MilkProtein</text><line style="stroke:#181818;stroke-width:0.5;" x1="23.5" x2="130.5" y1="703" y2="703"/></g><!--MD5=[65c1e5b21b014c7e9ef6e30b5107c73f]
+class Allergens--><g id="elem_Allergens"><rect codeLine="27" fill="#F1F1F1" height="230" id="Allergens" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="109" x="166.5" y="475"/><ellipse cx="180.5" cy="492" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M182.334,496.248 Q181.9238,496.459 181.4727,496.5645 Q181.0215,496.6699 180.5234,496.6699 Q178.7539,496.6699 177.8223,495.5039 Q176.8906,494.3379 176.8906,492.1348 Q176.8906,489.9258 177.8223,488.7598 Q178.7539,487.5938 180.5234,487.5938 Q181.0215,487.5938 181.4785,487.6992 Q181.9355,487.8047 182.334,488.0156 L182.334,489.9375 Q181.8887,489.5273 181.4697,489.3369 Q181.0508,489.1465 180.6055,489.1465 Q179.6563,489.1465 179.1729,489.8994 Q178.6895,490.6523 178.6895,492.1348 Q178.6895,493.6113 179.1729,494.3643 Q179.6563,495.1172 180.6055,495.1172 Q181.0508,495.1172 181.4697,494.9268 Q181.8887,494.7363 182.334,494.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="83" x="191.5" y="489.2402">«enumeration»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="52" x="207" y="501.2402">Allergens</text><line style="stroke:#181818;stroke-width:0.5;" x1="167.5" x2="274.5" y1="509" y2="509"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="30" x="172.5" y="522.2402">None</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="36" x="172.5" y="534.2402">Gluten</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="47" x="172.5" y="546.2402">Shellfish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="28" x="172.5" y="558.2402">Eggs</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="23" x="172.5" y="570.2402">Fish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="45" x="172.5" y="582.2402">Peanuts</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="21" x="172.5" y="594.2402">Soy</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="22" x="172.5" y="606.2402">Milk</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="25" x="172.5" y="618.2402">Nuts</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="36" x="172.5" y="630.2402">Celery</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="44" x="172.5" y="642.2402">Mustard</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="45" x="172.5" y="654.2402">Sesame</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="32" x="172.5" y="666.2402">Sulfur</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="38" x="172.5" y="678.2402">Lupine</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="42" x="172.5" y="690.2402">Mollusk</text><line style="stroke:#181818;stroke-width:0.5;" x1="167.5" x2="274.5" y1="697" y2="697"/></g><!--MD5=[a96594a83e2ecdc78cbf17c2ddf01934]
+class Category--><g id="elem_Category"><rect codeLine="45" fill="#F1F1F1" height="110" id="Category" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="109" x="310.5" y="535"/><ellipse cx="324.5" cy="552" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M326.334,556.248 Q325.9238,556.459 325.4727,556.5645 Q325.0215,556.6699 324.5234,556.6699 Q322.7539,556.6699 321.8223,555.5039 Q320.8906,554.3379 320.8906,552.1348 Q320.8906,549.9258 321.8223,548.7598 Q322.7539,547.5938 324.5234,547.5938 Q325.0215,547.5938 325.4785,547.6992 Q325.9355,547.8047 326.334,548.0156 L326.334,549.9375 Q325.8887,549.5273 325.4697,549.3369 Q325.0508,549.1465 324.6055,549.1465 Q323.6563,549.1465 323.1729,549.8994 Q322.6895,550.6523 322.6895,552.1348 Q322.6895,553.6113 323.1729,554.3643 Q323.6563,555.1172 324.6055,555.1172 Q325.0508,555.1172 325.4697,554.9268 Q325.8887,554.7363 326.334,554.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="83" x="335.5" y="549.2402">«enumeration»</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="50" x="352" y="561.2402">Category</text><line style="stroke:#181818;stroke-width:0.5;" x1="311.5" x2="418.5" y1="569" y2="569"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="28" x="316.5" y="582.2402">none</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="23" x="316.5" y="594.2402">dish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="46" x="316.5" y="606.2402">sidedish</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="40" x="316.5" y="618.2402">dessert</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="27" x="316.5" y="630.2402">soup</text><line style="stroke:#181818;stroke-width:0.5;" x1="311.5" x2="418.5" y1="637" y2="637"/></g><!--MD5=[46a869ae9a533cd0f135276579d5ca7a]
+class Meal--><g id="elem_Meal"><rect codeLine="53" fill="#F1F1F1" height="130" id="Meal" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="118" x="256" y="279"/><ellipse cx="297.5" cy="294" fill="#B1B1B1" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M295.0078,291.2754 L295.0078,289.752 L300.2168,289.752 L300.2168,291.2754 L298.4766,291.2754 L298.4766,296.9766 L300.2168,296.9766 L300.2168,298.5 L295.0078,298.5 L295.0078,296.9766 L296.748,296.9766 L296.748,291.2754 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="27" x="316.5" y="297.2402">Meal</text><line style="stroke:#181818;stroke-width:0.5;" x1="257" x2="373" y1="309" y2="309"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="53" x="262" y="322.2402">Date date</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="66" x="262" y="334.2402">String name</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="58" x="262" y="346.2402">Price price</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="106" x="262" y="358.2402">Allergens allergens</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="102" x="262" y="370.2402">Additives additives</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="100" x="262" y="382.2402">Category category</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="62" x="262" y="394.2402">URL image</text><line style="stroke:#181818;stroke-width:0.5;" x1="257" x2="373" y1="401" y2="401"/></g><!--MD5=[a40a7ac4b423335b0d34bf16cf36e547]
+class Price--><g id="elem_Price"><rect codeLine="63" fill="#F1F1F1" height="82" id="Price" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="114" x="455" y="549"/><ellipse cx="494.2" cy="564" fill="#B1B1B1" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M491.7078,561.2754 L491.7078,559.752 L496.9168,559.752 L496.9168,561.2754 L495.1766,561.2754 L495.1766,566.9766 L496.9168,566.9766 L496.9168,568.5 L491.7078,568.5 L491.7078,566.9766 L493.448,566.9766 L493.448,561.2754 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" font-style="italic" lengthAdjust="spacing" textLength="28" x="512.8" y="567.2402">Price</text><line style="stroke:#181818;stroke-width:0.5;" x1="456" x2="568" y1="579" y2="579"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="89" x="461" y="592.2402">double Students</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="102" x="461" y="604.2402">double Employees</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="77" x="461" y="616.2402">double Others</text><line style="stroke:#181818;stroke-width:0.5;" x1="456" x2="568" y1="623" y2="623"/></g><!--MD5=[44f8eb19823504585584232ecbf9b50a]
+class MealRepository--><g id="elem_MealRepository"><rect codeLine="72" fill="#F1F1F1" height="70" id="MealRepository" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="122" x="625" y="309"/><ellipse cx="641.7" cy="324" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M643.534,328.248 Q643.1238,328.459 642.6727,328.5645 Q642.2215,328.6699 641.7234,328.6699 Q639.9539,328.6699 639.0223,327.5039 Q638.0906,326.3379 638.0906,324.1348 Q638.0906,321.9258 639.0223,320.7598 Q639.9539,319.5938 641.7234,319.5938 Q642.2215,319.5938 642.6785,319.6992 Q643.1355,319.8047 643.534,320.0156 L643.534,321.9375 Q643.0887,321.5273 642.6697,321.3369 Q642.2508,321.1465 641.8055,321.1465 Q640.8563,321.1465 640.3729,321.8994 Q639.8895,322.6523 639.8895,324.1348 Q639.8895,325.6113 640.3729,326.3643 Q640.8563,327.1172 641.8055,327.1172 Q642.2508,327.1172 642.6697,326.9268 Q643.0887,326.7363 643.534,326.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="86" x="655.3" y="327.2402">MealRepository</text><line style="stroke:#181818;stroke-width:0.5;" x1="626" x2="746" y1="339" y2="339"/><line style="stroke:#181818;stroke-width:0.5;" x1="626" x2="746" y1="347" y2="347"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="110" x="631" y="360.2402">Meal Retrieve(int id)</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="104" x="631" y="372.2402">Meal[] RetrieveAll()</text></g><!--MD5=[36cf68794db5764e137581d8142a9ad8]
+class MensaView--><g id="elem_MensaView"><rect codeLine="80" fill="#F1F1F1" height="58" id="MensaView" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="172" x="414" y="7"/><ellipse cx="470" cy="22" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M471.834,26.248 Q471.4238,26.459 470.9727,26.5645 Q470.5215,26.6699 470.0234,26.6699 Q468.2539,26.6699 467.3223,25.5039 Q466.3906,24.3379 466.3906,22.1348 Q466.3906,19.9258 467.3223,18.7598 Q468.2539,17.5938 470.0234,17.5938 Q470.5215,17.5938 470.9785,17.6992 Q471.4355,17.8047 471.834,18.0156 L471.834,19.9375 Q471.3887,19.5273 470.9697,19.3369 Q470.5508,19.1465 470.1055,19.1465 Q469.1563,19.1465 468.6729,19.8994 Q468.1895,20.6523 468.1895,22.1348 Q468.1895,23.6113 468.6729,24.3643 Q469.1563,25.1172 470.1055,25.1172 Q470.5508,25.1172 470.9697,24.9268 Q471.3887,24.7363 471.834,24.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="52" x="489" y="25.2402">Mensa UI</text><line style="stroke:#181818;stroke-width:0.5;" x1="415" x2="585" y1="37" y2="37"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="160" x="420" y="50.2402">MensaViewModel viewModel</text><line style="stroke:#181818;stroke-width:0.5;" x1="415" x2="585" y1="57" y2="57"/></g><!--MD5=[c2f37ac31ee3eb8a86ec7fdc2eb607ca]
+class MensaViewModel--><g id="elem_MensaViewModel"><rect codeLine="83" fill="#F1F1F1" height="94" id="MensaViewModel" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="128" x="436" y="125"/><ellipse cx="450" cy="140" fill="#C2C2C2" rx="10" ry="10" style="stroke:#181818;stroke-width:1.0;"/><path d="M451.834,144.248 Q451.4238,144.459 450.9727,144.5645 Q450.5215,144.6699 450.0234,144.6699 Q448.2539,144.6699 447.3223,143.5039 Q446.3906,142.3379 446.3906,140.1348 Q446.3906,137.9258 447.3223,136.7598 Q448.2539,135.5938 450.0234,135.5938 Q450.5215,135.5938 450.9785,135.6992 Q451.4355,135.8047 451.834,136.0156 L451.834,137.9375 Q451.3887,137.5273 450.9697,137.3369 Q450.5508,137.1465 450.1055,137.1465 Q449.1563,137.1465 448.6729,137.8994 Q448.1895,138.6523 448.1895,140.1348 Q448.1895,141.6113 448.6729,142.3643 Q449.1563,143.1172 450.1055,143.1172 Q450.5508,143.1172 450.9697,142.9268 Q451.3887,142.7363 451.834,142.3262 Z " fill="#000000"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="98" x="463" y="143.2402">MensaViewModel</text><line style="stroke:#181818;stroke-width:0.5;" x1="437" x2="563" y1="155" y2="155"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="101" x="442" y="168.2402">Meal[] mainDishes</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="69" x="442" y="180.2402">Meal[] soups</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="97" x="442" y="192.2402">Meal[] sideDishes</text><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="82" x="442" y="204.2402">Meal[] desserts</text><line style="stroke:#181818;stroke-width:0.5;" x1="437" x2="563" y1="211" y2="211"/></g><!--MD5=[83943c81599ff976cd2d11ca6bd0903f]
+link Meal to Category--><g id="link_Meal_Category"><path codeLine="91" d="M328.14,409.11 C336.15,448.22 346.28,497.67 353.9,534.82 " fill="none" id="Meal-Category" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[f0956873d741f6002f9435003af6d4f9]
+link Meal to Allergens--><g id="link_Meal_Allergens"><path codeLine="92" d="M290.3,409.11 C282.52,429.3 273.68,452.24 264.98,474.83 " fill="none" id="Meal-Allergens" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[f60821a105bb6990ea6f66dbef69b95e]
+link Meal to Additives--><g id="link_Meal_Additives"><path codeLine="93" d="M255.94,380.85 C222.02,403.35 180.11,434.57 149,469 C142.97,475.67 137.18,482.92 131.69,490.44 " fill="none" id="Meal-Additives" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[6f3a1717bd990561bdfc68b5c7363058]
+link Meal to Price--><g id="link_Meal_Price"><path codeLine="94" d="M374.24,399.99 C395.13,420.7 418.11,445.05 437,469 C456.86,494.17 475.96,524.86 489.92,548.91 " fill="none" id="Meal-Price" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[ba8b447c28978f518697c55c771c54d6]
+reverse link MensaView to MensaViewModel--><g id="link_MensaView_MensaViewModel"><path codeLine="95" d="M500,78.45 C500,93.12 500,109.71 500,124.75 " fill="none" id="MensaView-backto-MensaViewModel" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="500,65.09,496,71.09,500,77.09,504,71.09,500,65.09" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[1c676a3193b18f172351b72b0dd43c28]
+link MealRepository to Meal--><g id="link_MealRepository_Meal"><path codeLine="96" d="M664.37,308.98 C643.77,279.8 609.68,241.18 567.5,229.5 C533.66,220.13 443.34,220.13 409.5,229.5 C383.54,236.69 363.03,257.09 347.84,278.71 " fill="none" id="MealRepository-Meal" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[450e14ff10fdceeec2bca2dd2c3ebfb1]
+link MensaViewModel to MealRepository--><g id="link_MensaViewModel_MealRepository"><path codeLine="97" d="M560.69,219.29 C569,226.07 577.31,233.1 585,240 C609.42,261.91 635.29,288.37 654.74,308.98 " fill="none" id="MensaViewModel-MealRepository" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[f7435a98dc7ca7913e266e4d698760b4]
+link MensaViewModel to Meal--><g id="link_MensaViewModel_Meal"><path codeLine="98" d="M435.78,207.37 C420.63,216.92 405.09,228 392,240 C379.49,251.47 367.63,265.2 357.12,278.85 " fill="none" id="MensaViewModel-Meal" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[007b82c1c82fe55bb3536a95aac4f9e5]
+reverse link DataSource to MealRepository--><g id="link_DataSource_MealRepository"><path codeLine="99" d="M588.74,344 C600.69,344 612.63,344 624.57,344 " fill="none" id="DataSource-backto-MealRepository" style="stroke:#181818;stroke-width:1.0;"/><polygon fill="none" points="588.65,351,568.65,344,588.65,337,588.65,351" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[c91a17254cf6b5d50e4a54f8f35bc554]
+@startuml
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+package Ports {
+		interface DataSource<TId, TEntity> {
+		TEntity Retrieve(TId id)
+		TEntity[] RetrieveAll()
+	}
+
+	class Additives << enumeration >> {
+        None
+        FoodColoring
+        Preservatives
+        Antioxidants
+        FlavorEnhancer
+        Phosphate
+        Sulphureted
+        Waxed
+        Blackend
+        Sweetener
+        Phenylalanine
+        Taurine
+        NitritePicklingSalt
+        Caffeinated
+        Quinine
+        MilkProtein
+	}
+
+	class Allergens << enumeration >> {
+        None
+        Gluten
+        Shellfish
+        Eggs
+        Fish
+        Peanuts
+        Soy
+        Milk
+        Nuts
+        Celery
+        Mustard
+        Sesame
+        Sulfur
+        Lupine
+        Mollusk
+    }
+
+	class Category << enumeration >> {
+		none
+		dish
+		sidedish
+		dessert
+		soup
+	}
+
+	interface Meal {
+		{field} Date date
+		{field} String name
+		{field} Price price
+		{field} Allergens allergens
+		{field} Additives additives
+		{field} Category category
+		{field} URL image		
+	}
+
+	interface Price {
+		double Students
+		double Employees
+		double Others
+	}
+
+}
+
+package Adapters {
+        class MealRepository {
+        Meal Retrieve(int id)
+        Meal[] RetrieveAll()        
+        }
+
+}
+
+
+class "Mensa UI" as MensaView {
+	MensaViewModel viewModel
+}
+class MensaViewModel {
+	Meal[] mainDishes
+	Meal[] soups
+	Meal[] sideDishes
+	Meal[] desserts
+}
+
+
+Meal - - Category
+Meal - - Allergens
+Meal - - Additives
+Meal - - Price
+MensaView o- - MensaViewModel
+MealRepository - - Meal
+MensaViewModel - - MealRepository
+MensaViewModel - - Meal
+DataSource <|- - MealRepository
+
+@enduml
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

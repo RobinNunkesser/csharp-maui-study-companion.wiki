@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="306px" preserveAspectRatio="none" style="width:231px;height:306px;background:#FFFFFF;" version="1.1" viewBox="0 0 231 306" width="231px" zoomAndPan="magnify"><defs/><g><rect height="10" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="33" x="190" y="5"/><text fill="#888888" font-family="Helvetica" font-size="10" lengthAdjust="spacing" textLength="33" x="190" y="12.7002">SCR04</text><rect height="24" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="93" x="67.5" y="21"/><text fill="#000000" font-family="Helvetica" font-size="14" font-weight="bold" lengthAdjust="spacing" textLength="83" x="72.5" y="36.7803">Professoren</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="34" x="10" y="80.7344">Name</text><line style="stroke:#000000;stroke-width:1.0;" x1="8" x2="45" y1="83.2656" y2="83.2656"/><line style="stroke:#000000;stroke-width:1.0;" x1="8" x2="8" y1="80.2656" y2="82.2656"/><line style="stroke:#000000;stroke-width:1.0;" x1="45" x2="45" y1="80.2656" y2="82.2656"/><path d="M128.5,69.1328 C126.57,69.1328 125,70.7028 125,72.6328 C125,74.5628 126.57,76.1328 128.5,76.1328 C129.09,76.1328 129.67,75.9928 130.16,75.7228 A1,1 0 0 0 130.29,75.8528 L131.29,76.8528 A1.02,1.02 0 1 0 132.73,75.4128 L131.73,74.4128 A1,1 0 0 0 131.57,74.2828 C131.84,73.7928 132.01,73.2228 132.01,72.6228 C132.01,70.6928 130.44,69.1228 128.51,69.1228 M128.5,70.1328 C129.89,70.1328 131,71.2428 131,72.6328 C131,73.2928 130.76,73.9028 130.34,74.3528 C130.33,74.3628 130.32,74.3728 130.31,74.3828 A1,1 0 0 0 130.18,74.5128 C129.74,74.9128 129.14,75.1428 128.49,75.1428 C127.1,75.1428 125.99,74.0328 125.99,72.6428 C125.99,71.2528 127.1,70.1428 128.49,70.1428 " fill="#000000" style="stroke:;stroke-width:0.0;stroke-dasharray:;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="115" x="7" y="98.8672">Prof. Dr. Bernasconi</text><path d="M126.5,87.2656 L125,88.7656 L127.5,91.2656 L125,93.7656 L126.5,95.2656 L130.5,91.2656 L126.5,87.2656 " fill="#000000" style="stroke:;stroke-width:0.0;stroke-dasharray:;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="104" x="7" y="115">Mobile Computing</text><line style="stroke:#AAAAAA;stroke-width:1.0;" x1="7" x2="123" y1="123.0313" y2="123.0313"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="100" x="7" y="139.1328">Prof. Dr. Moriarty</text><path d="M126.5,127.5313 L125,129.0313 L127.5,131.5313 L125,134.0313 L126.5,135.5313 L130.5,131.5313 L126.5,127.5313 " fill="#000000" style="stroke:;stroke-width:0.0;stroke-dasharray:;"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="67" x="7" y="155.2656">Mathematik</text><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="33" x="8" y="285.3281">Kurse</text><line style="stroke:#000000;stroke-width:1.0;" x1="6" x2="6" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="6" x2="44" y1="273.7266" y2="273.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="44" x2="44" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="44" x2="54" y1="287.8594" y2="287.8594"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="37" x="56" y="285.3281">Mensa</text><line style="stroke:#000000;stroke-width:1.0;" x1="54" x2="54" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="54" x2="96" y1="273.7266" y2="273.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="96" x2="96" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="96" x2="106" y1="287.8594" y2="287.8594"/><text fill="#000000" font-family="sans-serif" font-size="12" lengthAdjust="spacing" textLength="26" x="108" y="285.3281">Quiz</text><line style="stroke:#000000;stroke-width:1.0;" x1="106" x2="106" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="106" x2="137" y1="273.7266" y2="273.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="137" x2="137" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="137" x2="147" y1="287.8594" y2="287.8594"/><text fill="#000000" font-family="sans-serif" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="32" x="153" y="285.3281">Profs</text><line style="stroke:#000000;stroke-width:1.0;" x1="147" x2="147" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="147" x2="188" y1="273.7266" y2="273.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="188" x2="188" y1="273.7266" y2="287.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="188" x2="198" y1="287.8594" y2="287.8594"/><path d="M204.5,273.7266 L204,274.9166 C203.9,274.9466 203.81,274.9966 203.72,275.0466 L202.53,274.5466 L201.81,275.2666 L202.31,276.4566 C202.26,276.5566 202.22,276.6366 202.18,276.7366 L200.99,277.2366 L200.99,278.2366 L202.18,278.7366 C202.22,278.8366 202.26,278.9166 202.31,279.0166 L201.81,280.2066 L202.53,280.9266 L203.72,280.4266 C203.81,280.4666 203.9,280.5166 204,280.5566 L204.5,281.7466 L205.5,281.7466 L206,280.5566 C206.09,280.5166 206.19,280.4766 206.28,280.4266 L207.47,280.9266 L208.19,280.2066 L207.69,279.0166 C207.73,278.9266 207.78,278.8266 207.82,278.7366 L209.01,278.2366 L209.01,277.2366 L207.82,276.7366 C207.79,276.6466 207.74,276.5466 207.69,276.4566 L208.19,275.2666 L207.47,274.5466 L206.28,275.0466 C206.19,275.0066 206.09,274.9566 206,274.9166 L205.5,273.7266 L204.5,273.7266 M205,276.2266 C205.83,276.2266 206.5,276.8966 206.5,277.7266 C206.5,278.5566 205.83,279.2266 205,279.2266 C204.17,279.2266 203.5,278.5566 203.5,277.7266 C203.5,276.8966 204.17,276.2266 205,276.2266 " fill="#000000" style="stroke:;stroke-width:0.0;stroke-dasharray:;"/><line style="stroke:#000000;stroke-width:1.0;" x1="198" x2="198" y1="273.7266" y2="281.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="198" x2="213" y1="273.7266" y2="273.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="213" x2="213" y1="273.7266" y2="281.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="213" x2="223" y1="281.7266" y2="281.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="224" y1="51" y2="51"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="224" y1="288.8594" y2="288.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="5" y1="51" y2="272.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="224" x2="224" y1="272.7266" y2="288.8594"/><line style="stroke:#000000;stroke-width:1.0;" x1="224" x2="224" y1="51" y2="272.7266"/><line style="stroke:#000000;stroke-width:1.0;" x1="5" x2="5" y1="272.7266" y2="288.8594"/><rect height="10" style="stroke:#00000000;stroke-width:1.0;fill:none;" width="127" x="50.5" y="288.8594"/><text fill="#888888" font-family="Helvetica" font-size="10" lengthAdjust="spacing" textLength="127" x="50.5" y="296.5596">Low-fi prototype (wireframe)</text><!--MD5=[a3e34e23d8cae114c2164d1c1dfccfe5]
+@startsalt
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+title Professoren
+header SCR04
+footer Low-fi prototype (wireframe)
+{+
+{
+    .
+    "Name" | <&magnifying-glass>
+    Prof. Dr. Bernasconi | <&chevron-right>
+    Mobile Computing | .
+    - - - -
+    Prof. Dr. Moriarty | <&chevron-right>
+    Mathematik | .
+    .
+    .
+    .
+    .
+    .
+    .
+    .    
+}
+{/ Kurse | Mensa | Quiz | <b> Profs | <&cog> }
+}
+
+@endsalt
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

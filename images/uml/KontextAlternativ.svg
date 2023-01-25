@@ -1,0 +1,57 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?><svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" contentStyleType="text/css" height="292px" preserveAspectRatio="none" style="width:699px;height:292px;background:#FFFFFF;" version="1.1" viewBox="0 0 699 292" width="699px" zoomAndPan="magnify"><defs/><g><!--MD5=[4d6c9d3c63fa9474f88419932e451f45]
+cluster Mobile Apps--><g id="cluster_Mobile Apps"><path d="M133,48.81 L204,48.81 A3.75,3.75 0 0 1 206.5,51.31 L213.5,66.81 L471,66.81 A2.5,2.5 0 0 1 473.5,69.31 L473.5,135.31 A2.5,2.5 0 0 1 471,137.81 L133,137.81 A2.5,2.5 0 0 1 130.5,135.31 L130.5,51.31 A2.5,2.5 0 0 1 133,48.81 " style="stroke:#000000;stroke-width:1.5;fill:none;"/><line style="stroke:#000000;stroke-width:1.5;fill:none;" x1="130.5" x2="213.5" y1="66.81" y2="66.81"/><text fill="#000000" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="70" x="134.5" y="60.0502">Mobile Apps</text></g><!--MD5=[f4b0666ece22bb5f42b7ad81db473e69]
+cluster External Backend I--><g id="cluster_External Backend I"><path d="M165,196.81 L274,196.81 A3.75,3.75 0 0 1 276.5,199.31 L283.5,214.81 L348,214.81 A2.5,2.5 0 0 1 350.5,217.31 L350.5,283.31 A2.5,2.5 0 0 1 348,285.81 L165,285.81 A2.5,2.5 0 0 1 162.5,283.31 L162.5,199.31 A2.5,2.5 0 0 1 165,196.81 " style="stroke:#000000;stroke-width:1.5;fill:none;"/><line style="stroke:#000000;stroke-width:1.5;fill:none;" x1="162.5" x2="283.5" y1="214.81" y2="214.81"/><text fill="#000000" font-family="Helvetica" font-size="12" font-weight="bold" lengthAdjust="spacing" textLength="108" x="166.5" y="208.0502">External Backend I</text></g><!--MD5=[604ac28eb62b9cec15ab88a733caa912]
+entity SYS03--><g id="elem_SYS03"><rect fill="#F1F1F1" height="42" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="126" x="146.5" y="79.81"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="252.5" y="84.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="250.5" y="86.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="250.5" y="90.81"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="86" x="161.5" y="109.0502">SYS01 iOS App</text></g><!--MD5=[19bf7700686490d446566c559a47fb39]
+entity SYS04--><g id="elem_SYS04"><rect fill="#F1F1F1" height="42" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="149" x="308" y="79.81"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="437" y="84.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="435" y="86.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="435" y="90.81"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="109" x="323" y="109.0502">SYS02 Android App</text></g><!--MD5=[d59e51f5bc45ee7789214eac951a1f1a]
+entity SYS06--><g id="elem_SYS06"><rect fill="#F1F1F1" height="42" rx="2.5" ry="2.5" style="stroke:#181818;stroke-width:0.5;" width="156" x="178.5" y="227.81"/><rect fill="#F1F1F1" height="10" style="stroke:#181818;stroke-width:0.5;" width="15" x="314.5" y="232.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="312.5" y="234.81"/><rect fill="#F1F1F1" height="2" style="stroke:#181818;stroke-width:0.5;" width="4" x="312.5" y="238.81"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="116" x="193.5" y="257.0502">EXT01 Mensa Server</text></g><!--MD5=[76139374d29ed3e8b6619310ac1badcd]
+entity AC01--><g id="elem_AC01"><ellipse cx="58.5" cy="73.31" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M58.5,81.31 L58.5,108.31 M45.5,89.31 L71.5,89.31 M58.5,108.31 L45.5,123.31 M58.5,108.31 L71.5,123.31 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="105" x="6" y="134.0502">AC01 Studierender</text></g><!--MD5=[4f736ef134883ad956ce24c8f5cba1b3]
+entity AC02--><g id="elem_AC02"><ellipse cx="528.5" cy="73.31" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M528.5,81.31 L528.5,108.31 M515.5,89.31 L541.5,89.31 M528.5,108.31 L515.5,123.31 M528.5,108.31 L541.5,123.31 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="73" x="492" y="134.0502">AC02 Dozent</text></g><!--MD5=[532c055d432d5f0ebf0d9c95fccdd438]
+entity AC03--><g id="elem_AC03"><ellipse cx="646.5" cy="73.31" fill="#F1F1F1" rx="8" ry="8" style="stroke:#181818;stroke-width:0.5;"/><path d="M646.5,81.31 L646.5,108.31 M633.5,89.31 L659.5,89.31 M646.5,108.31 L633.5,123.31 M646.5,108.31 L659.5,123.31 " fill="none" style="stroke:#181818;stroke-width:0.5;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="92" x="600.5" y="134.0502">AC03 Mitarbeiter</text></g><!--MD5=[31ee571a2d4e966fc3c95060989f9f70]
+link AC01 to SYS03--><g id="link_AC01_SYS03"><path d="M111.29,100.81 C122.93,100.81 134.56,100.81 146.2,100.81 " fill="none" id="AC01-SYS03" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[a313f4f2e129c93493180f2bf5972c1d]
+link AC01 to SYS04--><g id="link_AC01_SYS04"><path d="M90.51,64.47 C106.16,49.44 126.28,33.71 148,25.81 C199.79,6.98 219.32,9.62 272,25.81 C306.13,36.3 339.19,61.31 360.11,79.57 " fill="none" id="AC01-SYS04" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[d017c04ebde8ec6fd9cf678383010a71]
+link AC02 to SYS03--><g id="link_AC02_SYS03"><path d="M504.84,64.59 C492.44,49.18 475.7,33.1 456,25.81 C425.15,14.4 339.16,15.3 308,25.81 C276.64,36.39 247.36,61.38 229.01,79.62 " fill="none" id="AC02-SYS03" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[4ea2fccf8b41e3a1a5dc07111cae6db3]
+link AC02 to SYS04--><g id="link_AC02_SYS04"><path d="M491.74,100.81 C480.23,100.81 468.72,100.81 457.21,100.81 " fill="none" id="AC02-SYS04" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[a036ecabb055a7124cf876d02c9da2be]
+link AC03 to SYS03--><g id="link_AC03_SYS03"><path d="M618.44,64.6 C604.29,49.4 585.74,33.48 565,25.81 C511.44,6 362.11,7.55 308,25.81 C276.64,36.39 247.36,61.38 229.01,79.62 " fill="none" id="AC03-SYS03" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[9f95044417ef510631b62aeb485a1682]
+link AC03 to SYS04--><g id="link_AC03_SYS04"><path d="M618.44,64.6 C604.29,49.4 585.74,33.48 565,25.81 C534.57,14.55 522.99,16.21 492,25.81 C458.1,36.31 425.36,61.31 404.65,79.58 " fill="none" id="AC03-SYS04" style="stroke:#181818;stroke-width:1.0;"/></g><!--MD5=[9dacc92fcab2c401cf40d1c55e8a65e7]
+link SYS03 to SYS06--><g id="link_SYS03_SYS06"><path d="M216.04,122.11 C224.49,148.37 239.21,194.11 248.38,222.58 " fill="none" id="SYS03-to-SYS06" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="250.02,227.68,251.075,217.8878,248.4904,222.9197,243.4585,220.3351,250.02,227.68" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="235.5" y="177.0502">REST/JSON</text></g><!--MD5=[496303d56631dcb1f5c6ef683b7c71a7]
+link SYS04 to SYS06--><g id="link_SYS04_SYS06"><path d="M364.98,122.11 C342.04,148.7 301.86,195.25 277.37,223.63 " fill="none" id="SYS04-to-SYS06" style="stroke:#181818;stroke-width:1.0;stroke-dasharray:7.0,7.0;"/><polygon fill="#181818" points="273.87,227.68,282.7811,223.4857,277.1392,223.8968,276.7281,218.255,273.87,227.68" style="stroke:#181818;stroke-width:1.0;"/><text fill="#000000" font-family="Helvetica" font-size="12" lengthAdjust="spacing" textLength="67" x="323.5" y="177.0502">REST/JSON</text></g><!--MD5=[19062ab1fb988eb5e4314e31c3ce6b0b]
+@startuml
+skinparam monochrome true
+skinparam componentStyle uml2
+skinparam defaultFont {
+    Size 12
+    Name Helvetica
+}
+
+actor :AC01 Studierender: as AC01
+actor :AC02 Dozent: as AC02
+actor :AC03 Mitarbeiter: as AC03
+
+package "Mobile Apps" {
+  component [SYS01 iOS App] as SYS03
+  component [SYS02 Android App] as SYS04
+}
+
+package "External Backend I" {
+  component [EXT01 Mensa Server] as SYS06
+}
+ 
+AC01 - SYS03
+AC01 - SYS04
+AC02 - SYS03
+AC02 - SYS04
+AC03 - SYS03
+AC03 - SYS04
+SYS03 ..> SYS06 : REST/JSON
+SYS04 ..> SYS06 : REST/JSON
+
+@enduml
+
+PlantUML version 1.2022.2(Sat Mar 05 17:30:19 CET 2022)
+(GPL source distribution)
+Java Runtime: OpenJDK Runtime Environment
+JVM: OpenJDK 64-Bit Server VM
+Default Encoding: UTF-8
+Language: de
+Country: DE
+--></g></svg>

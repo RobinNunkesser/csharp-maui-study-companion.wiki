@@ -1,0 +1,2 @@
+In vielen aktuell genutzten Prozessmodellen ist der Übergang zwischen Anforderungsspezifikation und Systemspezifikation fließend. Daher werden oft bereits in der Anforderungsmodellierung schon Datenflüsse, Kontrollflüsse und Zustandsübergänge modelliert. Hierzu können vor allem UML-Aktivitätsdiagramme, UML-Zustandsdiagramme und UML-Sequenzdiagramme genutzt werden. Diese werden dann später in der Umsetzungskonzeption verfeinert und ergänzt. Im Wiki wird daher im Anforderungsteil und im Umsetzungsteil auf die gleiche Seite verlinkt.
+
