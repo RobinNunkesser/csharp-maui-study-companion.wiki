@@ -12,6 +12,13 @@ Mitarbeitern im Wissenschaftsbetrieb und in der Verwaltung, die
 notwendigen Informationen für einen erfolgreichen Start zu beziehen.
 Auch im Alltag können hilfreiche Funktionen unterstützen.
 
+Leitend für die Produktidee sind insbesondere die Personas [PER09 Nadine](Personas),
+[PER08 Christian](Personas) und [PER10 Ralph](Personas):
+
+- **Nadine** benötigt einen klaren, verlässlichen Überblick über ihr Studium.
+- **Christian** braucht schnelle mobile Unterstützung für Orientierung und Organisation.
+- **Ralph** erwartet verlässliche Informationen und einen professionellen Eindruck im Lehralltag.
+
 Dazu gehört beispielsweise der Zugriff auf Stundenpläne und Speisepläne
 der Mensa, aber auch Gamificationanteile wie ein Quiz zu
 Studieninhalten.

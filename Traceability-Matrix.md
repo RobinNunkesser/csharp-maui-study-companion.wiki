@@ -15,6 +15,14 @@ Diese Seite schafft eine kompakte, textuelle **Rückverfolgbarkeit** zwischen fa
 | [`UC07`](UC07-Professoreninformationen-abrufen) | Informationen über Professoren abrufen | `SH01` | [SCR04 Professoren](SCR04-Professoren) | [Schnittstellen](Schnittstellen) |
 | [`UC08`](UC08-Anwendung-personalisieren) | Anwendung personalisieren | `SH01` | [SCR05 Einstellungen](SCR05-Einstellungen), [SCR08 Allergene](SCR08-Allergene), [SCR09 Zusatzstoffe](SCR09-Zusatzstoffe) | [Bausteinsicht](Bausteinsicht), [ADR03](ADR) |
 
+## Personas und ihre wichtigsten Bezüge
+
+| Persona | Fokus | Wichtige Use Cases | Wichtige Screens |
+|---|---|---|---|
+| [`PER09` Nadine](Personas) | strukturierte Studienorganisation und Überblick | [`UC01`](UC01-Veranstaltungsliste-einsehen), [`UC02`](UC02-Veranstaltung-exportieren), [`UC04`](UC04-Quizfrage-ansehen), [`UC05`](UC05-Quizfrage-beantworten), [`UC06`](UC06-Statistik-ansehen), [`UC08`](UC08-Anwendung-personalisieren) | [SCR01](SCR01-Veranstaltungen), [SCR03](SCR03-Quiz), [SCR05](SCR05-Einstellungen), [SCR06](SCR06-Statistik) |
+| [`PER08` Christian](Personas) | schneller mobiler Zugriff und organisatorische Unterstützung | [`UC01`](UC01-Veranstaltungsliste-einsehen), [`UC02`](UC02-Veranstaltung-exportieren), [`UC03`](UC03-Mensaplan-abrufen), [`UC04`](UC04-Quizfrage-ansehen), [`UC05`](UC05-Quizfrage-beantworten), [`UC08`](UC08-Anwendung-personalisieren) | [SCR01](SCR01-Veranstaltungen), [SCR02](SCR02-Mensaplan), [SCR03](SCR03-Quiz), [SCR05](SCR05-Einstellungen) |
+| [`PER10` Ralph](Personas) | professioneller Lehralltag und verlässliche Informationen | [`UC01`](UC01-Veranstaltungsliste-einsehen), [`UC02`](UC02-Veranstaltung-exportieren), [`UC07`](UC07-Professoreninformationen-abrufen), [`UC08`](UC08-Anwendung-personalisieren) | [SCR01](SCR01-Veranstaltungen), [SCR04](SCR04-Professoren), [SCR05](SCR05-Einstellungen) |
+
 ## Querschnittliche Leitdokumente
 
 | Artefakt | Zweck |
