@@ -58,7 +58,13 @@ Empfehlung für dieses Wiki:
 - Änderungen an Use Cases, Screens oder Architektur sollten in der [Traceability-Matrix](Traceability-Matrix) nachvollziehbar sein.
 - Größere Entscheidungen sollten zusätzlich als ADR dokumentiert werden.
 
-## 8. Schreib- und Linkkonventionen
+## 8. Nutzung als Lehrvorlage
+
+- Vor einer Abgabe müssen projektspezifisch **alle Beispielinhalte ersetzt** werden.
+- Die Seitenstruktur darf übernommen werden; Inhalte und Entscheidungen müssen **neu und passend zum eigenen Projekt** formuliert werden.
+- Für die Übernahme in ein neues Projekt sollten insbesondere [Anleitung](Anleitung) und [Abgabecheckliste](Abgabecheckliste) verwendet werden.
+
+## 9. Schreib- und Linkkonventionen
 
 - Seiten- und Linktitel möglichst konsistent halten.
 - Einen fachlichen Begriff möglichst nur in **einer** kanonischen Bezeichnung führen.

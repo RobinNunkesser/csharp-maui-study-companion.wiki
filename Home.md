@@ -13,6 +13,7 @@ Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstri
 | Planung und Priorisierung nutzen | [Projektstatus](Projektstatus), [Backlog](Backlog), [Roadmap](Roadmap), [OffeneFragen](OffeneFragen) |
 | Umsetzungsstand und Qualität prüfen | [Implementierungsabgleich](Implementierungsabgleich), [Teststrategie](Teststrategie) |
 | Rückverfolgbarkeit und Konventionen nutzen | [Traceability-Matrix](Traceability-Matrix), [Dokumentationskonventionen](Dokumentationskonventionen) |
+| Für die Vorlagen-Nutzung in der Lehre | [Anleitung](Anleitung), [Vorlagen](Vorlagen), [Abgabecheckliste](Abgabecheckliste) |
 | zielgruppenspezifisch lesen | [Lesepfade](Lesepfade) |
 
 ## Projekt auf einen Blick
@@ -53,6 +54,9 @@ Die App unterstützt Studierende, Lehrende und Mitarbeitende im Hochschulalltag.
 - [Roadmap](Roadmap)
 - [OffeneFragen](OffeneFragen)
 - [Lesepfade](Lesepfade)
+- [Anleitung](Anleitung)
+- [Vorlagen](Vorlagen)
+- [Abgabecheckliste](Abgabecheckliste)
 - [Traceability-Matrix](Traceability-Matrix)
 - [Dokumentationskonventionen](Dokumentationskonventionen)
 - [Glossar](Glossar)

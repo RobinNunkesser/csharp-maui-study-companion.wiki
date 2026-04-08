@@ -1,5 +1,5 @@
 Bei Abgabe eines Projektes sollte kein Erklärungstext und kein Inhalt der Beispiel-App mehr vorhanden sein.
-Unter [Anleitung](Anleitung) gibt es noch ein paar Tipps und Hinweise zum Umgang mit dem Wiki. 
+Unter [Anleitung](Anleitung) gibt es konkrete Hinweise zur Nutzung der Vorlage. Die [Abgabecheckliste](Abgabecheckliste) hilft beim finalen Gegenlesen.
 
 Die Quellen für einige der UML-Darstellungen finden sich im Unterverzeichnis uml des Wiki-Repositories.
 
