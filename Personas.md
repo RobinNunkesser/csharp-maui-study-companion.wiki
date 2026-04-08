@@ -1,6 +1,7 @@
 # Personas
 
-Diese Seite beschreibt die im Projekt verwendeten Personas. Die Beschreibungen wurden aus der Originalquelle in `/Users/nunkesser/repos/work/books/appsbook/tex/part02chapter01.tex` übernommen und für das Wiki strukturiert aufbereitet.
+Diese Seite beschreibt die im Projekt verwendeten Personas. Die Beschreibungen wurden aus [„App-Entwicklung für Mobile und Desktop
+”](https://link.springer.com/book/10.1007/978-3-662-67476-5) übernommen und für das Wiki strukturiert aufbereitet.
 
 ## Überblick
 
