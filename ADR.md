@@ -1,106 +1,98 @@
-## Entwurfsentscheidungen
+# Architekturentscheidungen (ADR)
 
-### ADR01 Verzicht auf eigenes Backend
+Diese Seite dokumentiert die wichtigsten **Entwurfsentscheidungen** der App in stabiler, referenzierbarer Form.
 
-##### Kontext
+## Überblick
+
+| ID | Titel | Status | Kurzfassung |
+|---|---|---|---|
+| `ADR01` | Verzicht auf eigenes Backend | Akzeptiert | Erste Version nutzt ausschließlich bereits vorhandene externe Datenquellen |
+| `ADR02` | Nutzung der Hexagonalen Architektur | Akzeptiert | fachliche und technische Entkopplung über Ports und Adapter |
+| `ADR03` | Essensfilter in Einstellungen | Akzeptiert | dauerhafte Mensa-Filter werden zentral in den Einstellungen gepflegt |
+| `ADR04` | Veranstaltungslisten nach Semester | Abgelöst | frühere Anzeigevariante wurde durch `ADR05` ersetzt |
+| `ADR05` | Alle Veranstaltungen des Studiengangs werden angezeigt | Akzeptiert | Anzeige aller Veranstaltungen plus Filterfunktion |
+
+## ADR01 Verzicht auf eigenes Backend
+
+**Status:** Akzeptiert  
+**Bezug:** Architektur, externe Datenquellen
+
+### Kontext
 
 Es ist möglich die App mit oder ohne eigenes Backend umzusetzen.
 
-##### Entscheidungsbeschreibung
+### Entscheidung
 
 In der ersten Version der App wird auf ein eigenes Backend verzichtet.
 
-##### Konsequenzen
+### Konsequenzen
 
-Ein Verzicht auf ein eigenes Backend bedeutet, dass nur die Daten
-dynamisch geladen werden können, die bereits in externen Backends bereit
-stehen. Für andere Datenaktualisierungen ist ein Update der App nötig.
+Ein Verzicht auf ein eigenes Backend bedeutet, dass nur die Daten dynamisch geladen werden können, die bereits in externen Backends bereit stehen. Für andere Datenaktualisierungen ist ein Update der App nötig.
 
-##### Status
+## ADR02 Nutzung der Hexagonalen Architektur
 
-Akzeptiert
+**Status:** Akzeptiert  
+**Bezug:** Gesamtarchitektur
 
-### ADR02 Nutzung der Hexagonalen Architektur
+### Kontext
 
-##### Kontext
+Das Projekt soll in möglichst sauberer Arbeitsteilung umgesetzt werden. Perspektivisch können verschiedene Backendtechnologien in verschiedenen Umgebungen zum Einsatz kommen.
 
-Das Projekt soll in möglichst sauberer Arbeitsteilung umgesetzt werden.
-Perspektivisch können verschiedene Backendtechnologien in verschiedenen
-Umgebungen zum Einsatz kommen.
+### Entscheidung
 
-##### Entscheidungsbeschreibung
+Als Makroarchitektur des Projekts wird die Hexagonale Architektur eingesetzt.
 
-Als Makroarchitektur des Projekts wird die Hexagonale Architektur
-eingesetzt.
+### Konsequenzen
 
-##### Konsequenzen
+Die saubere Entkopplung über Ports und Adapter erleichtert die Zusammenarbeit.
 
-Die saubere Entkopplung über Ports und Adapter erleichtert die
-Zusammenarbeit.
+## ADR03 Essensfilter in Einstellungen
 
-##### Status
+**Status:** Akzeptiert  
+**Bezug:** `UC03`, `UC08`
 
-Akzeptiert
+### Kontext
 
-### ADR03 Essensfilter in Einstellungen
+Das Essensangebot der Mensa muss an sinnvoller Stelle nach Allergenen und Zusatzstoffen gefiltert werden können.
 
-##### Kontext
+### Entscheidung
 
-Das Essensangebot der Mensa muss an sinnvoller Stelle nach Allergenen
-und Zusatzstoffen gefiltert werden können.
+Die Filter für Mensagerichte werden in den Einstellungen vorgenommen. Im Normalfall sind Allergien und der Wunsch nach dem Ausschluss von Zusatzstoffen dauerhafte Filter. Daher sind sie in den Einstellungen am besten aufgehoben.
 
-##### Entscheidungsbeschreibung
-
-Die Filter für Mensagerichte werden in den Einstellungen vorgenommen. Im
-Normalfall sind Allergien und der Wunsch nach dem Ausschluss von
-Zusatzstoffen dauerhafte Filter. Daher sind sie in den Einstellungen am
-besten aufgehoben.
-
-##### Konsequenzen
+### Konsequenzen
 
 Auch bei jedem Neustart der App sind die Filtereinstellungen aktiv.
 
-##### Status
+## ADR04 Veranstaltungslisten nach Semester
 
-Akzeptiert
+**Status:** Abgelöst  
+**Bezug:** `UC01`
 
-### ADR04 Veranstaltungslisten nach Semester
-
-##### Kontext
-
-Über die App lassen sich Veranstaltungslisten für das Studium einsehen.
-
-##### Entscheidungsbeschreibung
-
-Es wird jeweils die Veranstaltungsliste für das in den Einstellungen
-gewählte Semester angezeigt.
-
-##### Konsequenzen
-
-Studierende, die nicht mehr im „Plan” sind, müssen ggfs. häufiger in den
-Einstellungen das Semester wechseln.
-
-##### Status
-
-Abgelöst
-
-### ADR05 Alle Veranstaltungen des Studiengangs werden angezeigt
-
-##### Kontext
+### Kontext
 
 Über die App lassen sich Veranstaltungslisten für das Studium einsehen.
 
-##### Entscheidungsbeschreibung
+### Entscheidung
 
-Es werden alle Veranstaltungen des Studiengangs angezeigt. Zur einfachen
-Bedienung wird eine Filterfunktion bereitgestellt.
+Es wird jeweils die Veranstaltungsliste für das in den Einstellungen gewählte Semester angezeigt.
 
-##### Konsequenzen
+### Konsequenzen
 
-Es werden mehr Veranstaltungen angezeigt als für das aktuelle Semester
-nötig. Durch Filter lassen sich effizient die nötigen Veranstaltungen
-finden.
+Studierende, die nicht mehr im „Plan” sind, müssen ggfs. häufiger in den Einstellungen das Semester wechseln.
 
-##### Status
+## ADR05 Alle Veranstaltungen des Studiengangs werden angezeigt
 
-Akzeptiert
+**Status:** Akzeptiert  
+**Bezug:** `UC01`
+
+### Kontext
+
+Über die App lassen sich Veranstaltungslisten für das Studium einsehen.
+
+### Entscheidung
+
+Es werden alle Veranstaltungen des Studiengangs angezeigt. Zur einfachen Bedienung wird eine Filterfunktion bereitgestellt.
+
+### Konsequenzen
+
+Es werden mehr Veranstaltungen angezeigt als für das aktuelle Semester nötig. Durch Filter lassen sich effizient die nötigen Veranstaltungen finden.

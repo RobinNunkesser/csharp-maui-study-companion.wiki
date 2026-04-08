@@ -1,1 +1,59 @@
-Dieses Wiki beinhaltet einerseits das Konzept der ISD Companion App, andererseits dient es als Vorlage für Lehrveranstaltungen zum Buch [„App Engineering”](https://www.bod.de/buchshop/catalogsearch/result/index/?q=Robin+Nunkesser). Daher gibt es ergänzend [Erläuterungen](_Home).
+# Study Companion Wiki
+
+Dieses Wiki dokumentiert das Konzept der **ISD Companion App**. Gleichzeitig dient es als Vorlage für Lehrveranstaltungen zum Buch [„App Engineering”](https://www.bod.de/buchshop/catalogsearch/result/index/?q=Robin+Nunkesser).
+
+Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstrich** als **kanonische Projektdokumentation**. Ergänzende didaktische Hinweise finden sich unter [Erläuterungen](_Home).
+
+## Schnellstart
+
+| Ziel | Empfohlener Einstieg |
+|---|---|
+| Produkt und Nutzen verstehen | [Projektvision](Projektvision), [Personas](Personas), [Anwendungsfaelle](Anwendungsfaelle) |
+| Architektur und Umsetzung verstehen | [Systembeschreibung](Systembeschreibung), [Bausteinsicht](Bausteinsicht), [Schnittstellen](Schnittstellen) |
+| Planung und Priorisierung nutzen | [Projektstatus](Projektstatus), [Backlog](Backlog), [Roadmap](Roadmap), [OffeneFragen](OffeneFragen) |
+| Rückverfolgbarkeit und Konventionen nutzen | [Traceability-Matrix](Traceability-Matrix), [Dokumentationskonventionen](Dokumentationskonventionen) |
+| zielgruppenspezifisch lesen | [Lesepfade](Lesepfade) |
+
+## Projekt auf einen Blick
+
+Die App unterstützt Studierende, Lehrende und Mitarbeitende im Hochschulalltag. Zu den zentralen Funktionen gehören:
+
+- Stundenplan und Veranstaltungsübersicht
+- Export von Terminen
+- Abruf des Mensaplans
+- Quiz- und Statistikfunktionen
+- Informationen über Professoren
+- Personalisierung der Anwendung
+
+## Kanonische Kernseiten
+
+### Produkt und Anforderungen
+- [Projektvision](Projektvision)
+- [Randbedingungen](Randbedingungen)
+- [Kontext](Kontext)
+- [Domaene](Domaene)
+- [Anwendungsfaelle](Anwendungsfaelle)
+- [Qualitaetsanforderungen](Qualitaetsanforderungen)
+
+### Architektur und UX
+- [Systembeschreibung](Systembeschreibung)
+- [Schnittstellen](Schnittstellen)
+- [Bausteinsicht](Bausteinsicht)
+- [Interaktionsdesign](Interaktionsdesign)
+- [Benutzerschnittstellendesign](Benutzerschnittstellendesign)
+- [VisuellesDesign](VisuellesDesign)
+- [ADR](ADR)
+
+### Planung und Pflege
+- [Projektstatus](Projektstatus)
+- [Backlog](Backlog)
+- [Roadmap](Roadmap)
+- [OffeneFragen](OffeneFragen)
+- [Lesepfade](Lesepfade)
+- [Traceability-Matrix](Traceability-Matrix)
+- [Dokumentationskonventionen](Dokumentationskonventionen)
+- [Glossar](Glossar)
+
+## Hinweis zu Erläuterungsseiten
+
+Seiten mit Präfix `_` sind **bewusst nicht die fachliche Primärquelle**, sondern begleiten das Wiki als Lehr- und Erklärungsmaterial.

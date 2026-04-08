@@ -1,0 +1,38 @@
+# UC03 Mensaplan abrufen
+
+Diese Seite beschreibt den kanonischen Anwendungsfall `UC03`.
+
+## Kurzprofil
+
+| Feld | Inhalt |
+|---|---|
+| Ziel | Aktuelle Mensagerichte samt relevanter Merkmale anzeigen |
+| Quellen | `SH01` |
+| Akteure | `AC01`, `AC02`, `AC03` |
+| Vorbedingung | Keine |
+| Nachbedingungen | Keine |
+| Wichtige UI-Bezüge | `SCR02`, `SCR08`, `SCR09` |
+
+## Standardablauf
+
+![](images/uml/uc03.svg)
+
+## Alternativer Ablauf
+
+![](images/uml/uc03a1.svg)
+
+## Nutzerperspektive
+
+### US03-01 Schnelles Essen zwischen zwei Vorlesungen
+
+Ralph hat nur eine kurze Pause zwischen zwei Vorlesungen. Er hat wenig Zeit für die Essensentscheidung oder ggfs. noch woanders zu essen falls ihm die Gerichte nicht zusagen. Über die App kann er auf dem Weg schnell den Mensaplan abrufen und bereits eine Entscheidung treffen.
+
+### US03-02 Filterung des Essensangebots nach Kriterien
+
+Christian hält momentan eine spezielle Diät ein. Außerdem hat er eine Unverträglichkeit. Da diese Filter fest in der App hinterlegt sind, kann er sehr schnell schauen, ob heute ein passendes Gericht für ihn in der Mensa verfügbar ist.
+
+## Verweise
+
+- [Anwendungsfaelle](Anwendungsfaelle)
+- [Benutzerschnittstellendesign](Benutzerschnittstellendesign)
+- [Traceability-Matrix](Traceability-Matrix)
