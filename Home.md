@@ -1,6 +1,7 @@
 # Study Companion Wiki
 
-Dieses Wiki dokumentiert das Konzept der **ISD Companion App**. Gleichzeitig dient es als Vorlage für Lehrveranstaltungen zum Buch [„App Engineering”](https://www.bod.de/buchshop/catalogsearch/result/index/?q=Robin+Nunkesser).
+Dieses Wiki dokumentiert das Konzept der **ISD Companion App**. Gleichzeitig dient es als Vorlage für Lehrveranstaltungen zum Buch [„App-Entwicklung für Mobile und Desktop
+”](https://link.springer.com/book/10.1007/978-3-662-67476-5).
 
 Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstrich** als **kanonische Projektdokumentation**. Ergänzende didaktische Hinweise finden sich unter [Erläuterungen](_Home).
 
