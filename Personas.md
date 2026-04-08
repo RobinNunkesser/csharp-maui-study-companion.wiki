@@ -14,6 +14,8 @@ Die Personas `PER01` bis `PER07` sind für die Study-Companion-App **nicht leite
 
 ## PER09 – Nadine
 
+<img src="images/personas/figure_nadine.png" alt="PER09 Nadine" width="220" />
+
 ### Details
 
 Nadine studiert an einer großen Universität in Deutschland. Sie ist fleißig und legt viel Wert auf Ordnung. Mit technischen Hintergründen beschäftigt sie sich nur wenig, benutzt ihr Smartphone jedoch mehrmals täglich.
@@ -28,6 +30,8 @@ Nadine studiert an einer großen Universität in Deutschland. Sie ist fleißig u
 Für Nadine sind vor allem **Übersicht, Verlässlichkeit und einfache Bedienung** wichtig. Funktionen rund um Stundenplan, Materialzugriff und Studienorganisation sollten ohne technische Hürden nutzbar sein.
 
 ## PER08 – Christian
+
+<img src="images/personas/figure_christian.png" alt="PER08 Christian" width="220" />
 
 ### Details
 
@@ -44,6 +48,8 @@ Christian studiert an einer mittelgroßen Hochschule. Er ist recht bequem und nu
 Für Christian sind **schneller Zugriff, mobile Nutzbarkeit und geringe Interaktionskosten** entscheidend. Die App soll ihm helfen, ad hoc Orientierung zu bekommen und organisatorische Fehler zu vermeiden.
 
 ## PER10 – Ralph
+
+<img src="images/personas/figure_ralph.png" alt="PER10 Ralph" width="220" />
 
 ### Details
 
