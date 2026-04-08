@@ -6,14 +6,14 @@ Diese Seite ist der **kanonische Katalog** der fachlichen Nutzungsszenarien der 
 
 | ID | Titel | Primäre Akteure | Kernergebnis | Wichtige UI-Bezüge |
 |---|---|---|---|---|
-| `UC01` | [Veranstaltungsliste einsehen](UC01-Veranstaltungsliste-einsehen) | `AC01`, `AC02` | Veranstaltungen werden angezeigt | `SCR01` |
-| `UC02` | [Veranstaltung exportieren](UC02-Veranstaltung-exportieren) | `AC01`, `AC02` | Termin wird in den persönlichen Kalender übernommen | `SCR01` |
-| `UC03` | [Mensaplan abrufen](UC03-Mensaplan-abrufen) | `AC01`, `AC02`, `AC03` | aktuelle Essensangebote werden angezeigt | `SCR02`, `SCR08`, `SCR09` |
-| `UC04` | [Quizfrage ansehen](UC04-Quizfrage-ansehen) | `AC01` | eine Quizfrage wird angezeigt | `SCR03` |
-| `UC05` | [Quizfrage beantworten](UC05-Quizfrage-beantworten) | `AC01` | Antwort wird gespeichert und bewertet | `SCR03`, `SCR06` |
-| `UC06` | [Statistik ansehen](UC06-Statistik-ansehen) | `AC01` | persönliche Quizstatistik wird angezeigt | `SCR06` |
-| `UC07` | [Informationen über Professoren abrufen](UC07-Professoreninformationen-abrufen) | `AC01` | Kontaktdaten und Informationen werden angezeigt | `SCR04` |
-| `UC08` | [Anwendung personalisieren](UC08-Anwendung-personalisieren) | `AC01`, `AC02`, `AC03` | Einstellungen werden gespeichert | `SCR05`, `SCR08`, `SCR09` |
+| `UC01` | [Veranstaltungsliste einsehen](UC01-Veranstaltungsliste-einsehen) | `AC01`, `AC02` | Veranstaltungen werden angezeigt | [SCR01](SCR01-Veranstaltungen) |
+| `UC02` | [Veranstaltung exportieren](UC02-Veranstaltung-exportieren) | `AC01`, `AC02` | Termin wird in den persönlichen Kalender übernommen | [SCR01](SCR01-Veranstaltungen) |
+| `UC03` | [Mensaplan abrufen](UC03-Mensaplan-abrufen) | `AC01`, `AC02`, `AC03` | aktuelle Essensangebote werden angezeigt | [SCR02](SCR02-Mensaplan), [SCR08](SCR08-Allergene), [SCR09](SCR09-Zusatzstoffe) |
+| `UC04` | [Quizfrage ansehen](UC04-Quizfrage-ansehen) | `AC01` | eine Quizfrage wird angezeigt | [SCR03](SCR03-Quiz) |
+| `UC05` | [Quizfrage beantworten](UC05-Quizfrage-beantworten) | `AC01` | Antwort wird gespeichert und bewertet | [SCR03](SCR03-Quiz), [SCR06](SCR06-Statistik) |
+| `UC06` | [Statistik ansehen](UC06-Statistik-ansehen) | `AC01` | persönliche Quizstatistik wird angezeigt | [SCR06](SCR06-Statistik) |
+| `UC07` | [Informationen über Professoren abrufen](UC07-Professoreninformationen-abrufen) | `AC01` | Kontaktdaten und Informationen werden angezeigt | [SCR04](SCR04-Professoren) |
+| `UC08` | [Anwendung personalisieren](UC08-Anwendung-personalisieren) | `AC01`, `AC02`, `AC03` | Einstellungen werden gespeichert | [SCR05](SCR05-Einstellungen), [SCR08](SCR08-Allergene), [SCR09](SCR09-Zusatzstoffe) |
 
 ## Hinweise zur Nutzung
 
