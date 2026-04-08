@@ -7,9 +7,126 @@ Version mit statisch hinterlegten Fragen umgesetzt werden. Die konkrete
 Umsetzung sollte aber natütlich trotzdem zukünftig einfach ergänzt
 werden können.
 
-<img src="images/uml/BausteineQuiz.svg" style="width:75.0%" alt="Quiz" />
+```mermaid
+classDiagram
+    class QuizView {
+        +viewModel : QuizViewModel
+    }
+    class StatisticsView {
+        +viewModel : QuizViewModel
+    }
+    class QuizViewModel {
+        +questions : YesNoQuestion[]
+        +answeredQuestions : int
+        +correctAnswers : int
+        +falseAnswers : int
+        +skippedQuestions : int
+    }
+    class Question {
+        <<interface>>
+        +text : string
+    }
+    class YesNoQuestion {
+        <<interface>>
+        +answer : bool
+    }
+    class ConcreteYesNoQuestion {
+        +text : string
+        +answer : bool
+    }
+
+    QuizView o-- QuizViewModel
+    StatisticsView o-- QuizViewModel
+    QuizView -- StatisticsView
+    QuizViewModel --> ConcreteYesNoQuestion
+    Question <|-- YesNoQuestion
+    YesNoQuestion <|-- ConcreteYesNoQuestion
+```
 
 Die Anzeige von Mensaessen hängt von externen Daten ab, hier sind wir
 also auf jeden Fall davon abhängig, ein Repository zu nutzen.
 
-![Quiz](images/uml/BausteineMensa.svg)
+```mermaid
+classDiagram
+    class DataSource {
+        <<interface>>
+        +Retrieve(id)
+        +RetrieveAll()
+    }
+    class MealRepository {
+        +Retrieve(id)
+        +RetrieveAll()
+    }
+    class MensaView {
+        +viewModel : MensaViewModel
+    }
+    class MensaViewModel {
+        +mainDishes : Meal[]
+        +soups : Meal[]
+        +sideDishes : Meal[]
+        +desserts : Meal[]
+    }
+    class Meal {
+        +date : Date
+        +name : String
+        +price : Price
+        +allergens : Allergens
+        +additives : Additives
+        +category : Category
+        +image : URL
+    }
+    class Price {
+        +students : double
+        +employees : double
+        +others : double
+    }
+    class Category {
+        <<enumeration>>
+        none
+        dish
+        sidedish
+        dessert
+        soup
+    }
+    class Allergens {
+        <<enumeration>>
+        None
+        Gluten
+        Shellfish
+        Eggs
+        Fish
+        Peanuts
+        Soy
+        Milk
+        Nuts
+        Celery
+        Mustard
+        Sesame
+        Sulfur
+        Lupine
+        Mollusk
+    }
+    class Additives {
+        <<enumeration>>
+        None
+        FoodColoring
+        Preservatives
+        Antioxidants
+        FlavorEnhancer
+        Phosphate
+        Sweetener
+        Caffeinated
+        Quinine
+    }
+
+    MensaView o-- MensaViewModel
+    MealRepository --> Meal
+    MensaViewModel --> MealRepository
+    MensaViewModel --> Meal
+    DataSource <|-- MealRepository
+    Meal --> Category
+    Meal --> Allergens
+    Meal --> Additives
+    Meal --> Price
+```
+

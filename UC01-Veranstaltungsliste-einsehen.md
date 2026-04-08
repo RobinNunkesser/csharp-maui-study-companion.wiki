@@ -15,11 +15,23 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC01`.
 
 ## Standardablauf
 
-![](images/uml/uc01.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Veranstaltungsliste wird angezeigt]
+    A --> Ende([Ende])
+```
 
 ## Alternativer Ablauf
 
-![](images/uml/uc01a1.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Veranstaltungsliste wird angezeigt]
+    A --> B{Filter anwenden?}
+    B -- Nein --> Ende([Ende])
+    B -- Ja --> C[Filter anwenden]
+    C --> D[Gefilterte Veranstaltungsliste wird angezeigt]
+    D --> Ende
+```
 
 ## Nutzerperspektive
 

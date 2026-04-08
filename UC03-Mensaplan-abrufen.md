@@ -15,11 +15,26 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC03`.
 
 ## Standardablauf
 
-![](images/uml/uc03.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Mensaplan des heutigen Tages anzeigen]
+    A --> Ende([Ende])
+```
 
 ## Alternativer Ablauf
 
-![](images/uml/uc03a1.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A{Mensa geöffnet?}
+    A -- Nein --> B[Meldung: Mensa ist geschlossen]
+    B --> Ende([Ende])
+    A -- Ja --> C[Mensaplan des heutigen Tages anzeigen]
+    C --> D{Filter für Allergene oder Zusatzstoffe anwenden?}
+    D -- Nein --> Ende
+    D -- Ja --> E[Filter auswählen]
+    E --> F[Gefilterten Mensaplan anzeigen]
+    F --> Ende
+```
 
 ## Nutzerperspektive
 

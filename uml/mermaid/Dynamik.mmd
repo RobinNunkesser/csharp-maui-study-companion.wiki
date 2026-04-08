@@ -1,0 +1,34 @@
+flowchart LR
+    AC01[AC01 Studierender]
+    AC02[AC02 Dozent]
+    AC03[AC03 Mitarbeiter]
+
+    subgraph APP[ISD Companion App]
+        UC01([UC01 Veranstaltungsliste einsehen])
+        UC02([UC02 Veranstaltung exportieren])
+        UC03([UC03 Mensaplan abrufen])
+        UC04([UC04 Quizfrage ansehen])
+        UC05([UC05 Quizfrage beantworten])
+        UC06([UC06 Statistik ansehen])
+        UC07([UC07 Professoreninformationen abrufen])
+        UC08([UC08 Anwendung personalisieren])
+        UCS0801([UCS08-01 Unverträglichkeiten erfassen])
+        UCS0802([UCS08-02 Statusgruppe einstellen])
+    end
+
+    AC03 --> UC03
+    AC03 --> UC08
+    AC02 --> UC01
+    AC02 --> UC02
+    AC02 --> UC03
+    AC02 --> UC08
+    AC01 --> UC01
+    AC01 --> UC02
+    AC01 --> UC03
+    AC01 --> UC04
+    AC01 --> UC05
+    AC01 --> UC06
+    AC01 --> UC07
+    AC01 --> UC08
+    UC08 --> UCS0801
+    UC08 --> UCS0802

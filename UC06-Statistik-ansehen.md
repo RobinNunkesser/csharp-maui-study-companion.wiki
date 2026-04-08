@@ -15,7 +15,11 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC06`.
 
 ## Standardablauf
 
-![](images/uml/uc06.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Quizstatistik anzeigen]
+    A --> Ende([Ende])
+```
 
 ## Nutzerperspektive
 

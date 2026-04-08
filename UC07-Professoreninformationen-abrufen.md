@@ -15,7 +15,12 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC07`.
 
 ## Standardablauf
 
-![](images/uml/uc07.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Professor auswählen]
+    A --> B[Basisinformationen anzeigen]
+    B --> Ende([Ende])
+```
 
 ## Nutzerperspektive
 

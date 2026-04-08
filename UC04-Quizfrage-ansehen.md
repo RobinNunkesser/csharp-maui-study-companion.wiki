@@ -15,11 +15,23 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC04`.
 
 ## Standardablauf
 
-![](images/uml/uc04.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Quizfrage wird angezeigt]
+    A --> Ende([Ende])
+```
 
 ## Alternativer Ablauf
 
-![](images/uml/uc04a1.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Quizfrage wird angezeigt]
+    A --> B{Frage überspringen?}
+    B -- Nein --> Ende([Ende])
+    B -- Ja --> C[Quizfrage überspringen]
+    C --> D[Neue Quizfrage wird angezeigt]
+    D --> Ende
+```
 
 ## Nutzerperspektive
 

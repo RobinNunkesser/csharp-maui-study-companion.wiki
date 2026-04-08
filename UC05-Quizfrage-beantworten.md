@@ -15,7 +15,12 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC05`.
 
 ## Standardablauf
 
-![](images/uml/uc05.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Antwort auf die Frage abgeben]
+    A --> B[Rückmeldung zur Korrektheit anzeigen]
+    B --> Ende([Ende])
+```
 
 ## Nutzerperspektive
 

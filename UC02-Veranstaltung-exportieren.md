@@ -15,7 +15,13 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC02`.
 
 ## Standardablauf
 
-![](images/uml/uc02.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Veranstaltung auswählen]
+    A --> B[Ziel für den Export wählen]
+    B --> C[Veranstaltung exportieren]
+    C --> Ende([Ende])
+```
 
 ## Nutzerperspektive
 

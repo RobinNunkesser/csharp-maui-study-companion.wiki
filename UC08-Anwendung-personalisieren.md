@@ -15,7 +15,13 @@ Diese Seite beschreibt den kanonischen Anwendungsfall `UC08`.
 
 ## Standardablauf
 
-![](images/uml/uc08.svg)
+```mermaid
+flowchart TD
+    Start([Start]) --> A[Einstellungen anzeigen]
+    A --> B[Einstellung ändern]
+    B --> C[Änderung speichern]
+    C --> Ende([Ende])
+```
 
 ## Slices
 

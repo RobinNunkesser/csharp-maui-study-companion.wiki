@@ -1,0 +1,32 @@
+flowchart LR
+    AC01[AC01 Studierender]
+    AC02[AC02 Dozent]
+    AC03[AC03 Mitarbeiter]
+    AC04[AC04 Redakteur]
+
+    subgraph APPS[Apps]
+        SYS01[SYS01 iOS App]
+        SYS02[SYS02 Android App]
+        SYS03[SYS03 macOS App]
+        SYS04[SYS04 Windows App]
+    end
+
+    subgraph MB[Mobile Backend]
+        SYS05[SYS05 Server]
+    end
+
+    subgraph EB[Enterprise Backend]
+        EXT02[EXT02 Web Server]
+        EXT03[EXT03 DB Server]
+    end
+
+    EXT01[EXT01 Mensa Server]
+
+    AC01 --> APPS
+    AC02 --> APPS
+    AC03 --> APPS
+    AC04 --> EB
+    APPS -. REST/JSON .-> SYS05
+    SYS05 -. REST/JSON .-> EXT01
+    SYS05 --> EXT02
+    EXT02 -.-> EXT03
