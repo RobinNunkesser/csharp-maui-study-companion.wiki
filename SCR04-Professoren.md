@@ -36,6 +36,12 @@ Diese Seite beschreibt den Screen `SCR04` der App.
 | Suchfeld | Zeigt Professoren passend zum Suchbegriff |
 | Listenelement | Öffnet Detail- oder Webansicht in `SCR07` |
 
+## Datenquelle und V1-Verhalten
+
+- **Aktuelle Minimalanforderung:** Name, Fachgebiet bzw. Kontext und ein weiterführender Link
+- **V1 zulässig:** statische lokale Liste oder externer Weblink
+- **Zielbild:** klar definierter Service bzw. eine strukturierte Datenquelle für Professoreninformationen
+
 ## Textschlüssel
 
 | Schlüssel | de | en |

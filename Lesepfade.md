@@ -15,25 +15,29 @@ Diese Seite bündelt empfohlene **Einstiegsreihenfolgen** für unterschiedliche 
 
 1. [Home](Home)
 2. [Systembeschreibung](Systembeschreibung)
-3. [Bausteinsicht](Bausteinsicht)
-4. [Schnittstellen](Schnittstellen)
+3. [Schnittstellen](Schnittstellen)
+4. [Bausteinsicht](Bausteinsicht)
 5. [ADR](ADR)
-6. [Interaktionsdesign](Interaktionsdesign)
-7. [Benutzerschnittstellendesign](Benutzerschnittstellendesign)
+6. [Implementierungsabgleich](Implementierungsabgleich)
+7. [Teststrategie](Teststrategie)
+8. [Interaktionsdesign](Interaktionsdesign)
+9. [Benutzerschnittstellendesign](Benutzerschnittstellendesign)
 
 ## Für Planning Agents
 
 1. [Home](Home)
 2. [Projektstatus](Projektstatus)
-3. [Backlog](Backlog)
-4. [Roadmap](Roadmap)
-5. [OffeneFragen](OffeneFragen)
-6. [Dokumentationskonventionen](Dokumentationskonventionen)
-7. [Anwendungsfaelle](Anwendungsfaelle)
-8. [Systembeschreibung](Systembeschreibung)
-9. [Bausteinsicht](Bausteinsicht)
-10. [Schnittstellen](Schnittstellen)
-11. [Traceability-Matrix](Traceability-Matrix)
+3. [Implementierungsabgleich](Implementierungsabgleich)
+4. [Teststrategie](Teststrategie)
+5. [Backlog](Backlog)
+6. [Roadmap](Roadmap)
+7. [OffeneFragen](OffeneFragen)
+8. [Dokumentationskonventionen](Dokumentationskonventionen)
+9. [Anwendungsfaelle](Anwendungsfaelle)
+10. [Systembeschreibung](Systembeschreibung)
+11. [Bausteinsicht](Bausteinsicht)
+12. [Schnittstellen](Schnittstellen)
+13. [Traceability-Matrix](Traceability-Matrix)
 
 ## Für Lehrveranstaltungen und Erläuterungen
 

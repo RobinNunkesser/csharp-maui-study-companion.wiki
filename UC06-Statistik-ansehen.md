@@ -21,6 +21,12 @@ flowchart TD
     A --> Ende([Ende])
 ```
 
+## Akzeptanzkriterien
+
+- `SCR06` zeigt mindestens die Anzahl beantworteter, richtiger, falscher und übersprungener Fragen an.
+- Die Werte stimmen mit den in der laufenden App-Session erfassten Quizaktionen überein.
+- Die Statistikansicht ist aus dem Quizfluss heraus nachvollziehbar erreichbar.
+
 ## Nutzerperspektive
 
 ### US06-01 Statistik ansehen

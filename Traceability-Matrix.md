@@ -25,6 +25,8 @@ Diese Seite schafft eine kompakte, textuelle **Rückverfolgbarkeit** zwischen fa
 | [Backlog](Backlog) | priorisierte Arbeitspakete |
 | [Roadmap](Roadmap) | grobe Umsetzungsreihenfolge |
 | [OffeneFragen](OffeneFragen) | noch zu klärende Punkte |
+| [Implementierungsabgleich](Implementierungsabgleich) | dokumentierter Abgleich zwischen Wiki und MAUI-Umsetzung |
+| [Teststrategie](Teststrategie) | Prüfpunkte und Abnahmesicht |
 | [Dokumentationskonventionen](Dokumentationskonventionen) | Regeln für Struktur und Pflege |
 | [Projektstatus](Projektstatus) | aktueller Dokumentations- und Planungsstand |
 

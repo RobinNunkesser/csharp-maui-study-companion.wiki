@@ -33,6 +33,13 @@ flowchart TD
     D --> Ende
 ```
 
+## Akzeptanzkriterien
+
+- Beim Öffnen von `SCR01` wird eine nach sinnvollen Gruppen strukturierte Veranstaltungsliste angezeigt.
+- Die Nutzerin oder der Nutzer kann mindestens eine Veranstaltung auswählen.
+- Falls Filter oder Suche aktiv sind, wird die Liste entsprechend eingeschränkt dargestellt.
+- Die Anzeige bleibt auch dann stabil, wenn keine Daten verfügbar sind; stattdessen wird ein leerer oder informativer Zustand gezeigt.
+
 ## Nutzerperspektive
 
 ### US01-01 Hilfe bei der Terminorganisation

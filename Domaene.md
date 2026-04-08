@@ -85,3 +85,10 @@ classDiagram
     Quiz --> Statistics
 ```
 
+## Kernaussagen
+
+- Die App verbindet drei fachliche Kernbereiche: **Veranstaltungen**, **Mensa** und **Quiz**.
+- Nutzereinstellungen wie Statusgruppe, Allergene und Zusatzstoffe beeinflussen die Darstellung der Mensadaten.
+- Professoreninformationen sind als eigener Domänenbereich vorgesehen, müssen aber hinsichtlich Quelle und Detailtiefe noch geschärft werden.
+- Das Modell ist bewusst so gehalten, dass Mock-Daten und echte Datenquellen denselben fachlichen Verträgen folgen können.
+

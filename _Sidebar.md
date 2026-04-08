@@ -2,6 +2,8 @@
 - [Home](Home)
 - [Lesepfade](Lesepfade)
 - [Projektstatus](Projektstatus)
+- [Implementierungsabgleich](Implementierungsabgleich)
+- [Teststrategie](Teststrategie)
 - [Backlog](Backlog)
 - [Roadmap](Roadmap)
 - [OffeneFragen](OffeneFragen)

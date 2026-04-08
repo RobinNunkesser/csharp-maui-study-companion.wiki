@@ -43,6 +43,12 @@ classDiagram
     YesNoQuestion <|-- ConcreteYesNoQuestion
 ```
 
+### Kernaussagen zum Quiz-Baustein
+
+- Quiz und Statistik teilen sich ein gemeinsames ViewModel.
+- Die Fragearten sind über Interfaces abstrahiert und damit grundsätzlich erweiterbar.
+- Für V1 genügt ein statischer Fragenbestand; spätere Iterationen können auf eine andere Quelle umsteigen.
+
 Die Anzeige von Mensaessen hängt von externen Daten ab, hier sind wir
 also auf jeden Fall davon abhängig, ein Repository zu nutzen.
 
@@ -129,4 +135,10 @@ classDiagram
     Meal --> Additives
     Meal --> Price
 ```
+
+### Kernaussagen zum Mensa-Baustein
+
+- Der Mensabereich ist explizit auf eine austauschbare Datenquelle ausgelegt.
+- Filterung und Preisdarstellung hängen sowohl vom Gericht als auch von Nutzereinstellungen ab.
+- Diese Struktur ist gut für Mock- und Produktivimplementierungen geeignet, solange die Verträge stabil bleiben.
 

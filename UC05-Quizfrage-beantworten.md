@@ -22,6 +22,13 @@ flowchart TD
     B --> Ende([Ende])
 ```
 
+## Akzeptanzkriterien
+
+- Nach der Antwort wird unmittelbar angezeigt, ob die Antwort richtig oder falsch war.
+- Die zugehörigen Statistikwerte werden innerhalb der laufenden App-Session aktualisiert.
+- In **V1** ist die Statistik mindestens **sessionspezifisch** verfügbar; eine dauerhafte geräteübergreifende Persistenz ist nicht vorausgesetzt.
+- Das System bleibt erweiterbar, falls spätere Versionen die Statistik dauerhaft speichern sollen.
+
 ## Nutzerperspektive
 
 ### US05-01 Beantworten von Fragen

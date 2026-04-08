@@ -23,6 +23,13 @@ flowchart TD
     C --> Ende([Ende])
 ```
 
+## Akzeptanzkriterien
+
+- Aus `SCR01` kann eine konkrete Veranstaltung zum Export ausgewählt werden.
+- Vor dem Schreiben in den Kalender wird ein Zielkalender oder eine vergleichbare Bestätigung gewählt.
+- Bei erfolgreichem Export ist der Termin im nativen Gerätekalender vorhanden.
+- Bei fehlender Berechtigung oder fehlendem Kalender endet der Ablauf kontrolliert mit einer verständlichen Meldung.
+
 ## Nutzerperspektive
 
 ### US02-01 Nutzung eines eigenen Kalenders

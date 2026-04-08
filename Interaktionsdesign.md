@@ -23,3 +23,9 @@ stateDiagram-v2
     SCR05 --> SCR09 : Zusatzstoffe
 ```
 
+## Kernaussagen
+
+- Die App ist als **tabbasierte Navigation** mit klar getrennten Hauptbereichen gedacht.
+- Vertiefende Ansichten entstehen vor allem aus **Quiz**, **Professoren** und **Einstellungen** heraus.
+- Einstellungen wirken quer über mehrere Funktionen hinweg und sind daher ein zentraler Knotenpunkt im Navigationsmodell.
+

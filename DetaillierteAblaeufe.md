@@ -16,3 +16,9 @@ sequenceDiagram
     end
 ```
 
+## Kernaussagen
+
+- Der Mensafluss hängt von einer externen Quelle ab und benötigt daher sauberes Fehlerverhalten.
+- Die App fragt zunächst den Status bzw. die Verfügbarkeit ab und reagiert dann unterschiedlich auf „geöffnet“ oder „geschlossen“.
+- Dieser Ablauf ist ein zentrales Beispiel für die Qualitätsanforderung `REQ01` zur weiteren Nutzbarkeit bei Problemen externer Systeme.
+

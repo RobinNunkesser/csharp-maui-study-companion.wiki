@@ -33,6 +33,12 @@ flowchart TD
     D --> Ende
 ```
 
+## Akzeptanzkriterien
+
+- Auf `SCR03` wird jederzeit genau eine aktuelle Quizfrage angezeigt.
+- Die Frage kann beantwortet oder übersprungen werden.
+- Der Zugang zur Statistikansicht (`SCR06`) ist aus der Quizansicht erreichbar.
+
 ## Nutzerperspektive
 
 ### US04-01 Spielerisches Lernen

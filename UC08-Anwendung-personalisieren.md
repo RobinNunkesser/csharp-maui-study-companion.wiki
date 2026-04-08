@@ -23,6 +23,12 @@ flowchart TD
     C --> Ende([Ende])
 ```
 
+## Akzeptanzkriterien
+
+- Nutzerinnen und Nutzer können auf `SCR05` mindestens Statusgruppe, Allergene und Zusatzstoffe einstellen.
+- Änderungen werden lokal gespeichert und wirken sich auf betroffene Screens aus.
+- Die App bleibt auch nach Neustart in einem konsistenten Zustand mit den zuletzt gewählten Einstellungen.
+
 ## Slices
 
 Jede Einstellung sollte in einem eigenen Slice umgesetzt werden:

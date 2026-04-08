@@ -36,6 +36,13 @@ flowchart TD
     F --> Ende
 ```
 
+## Akzeptanzkriterien
+
+- Beim Öffnen von `SCR02` wird der Mensaplan für den relevanten Tag geladen und dargestellt.
+- Preise und Filterung berücksichtigen die gewählte Statusgruppe sowie die eingestellten Allergene und Zusatzstoffe.
+- Ist die Mensa geschlossen oder die Datenquelle nicht erreichbar, wird ein verständlicher Hinweis statt eines Absturzes angezeigt.
+- Die App bleibt auch bei Ausfall der externen Quelle grundsätzlich weiter benutzbar (`REQ01`).
+
 ## Nutzerperspektive
 
 ### US03-01 Schnelles Essen zwischen zwei Vorlesungen

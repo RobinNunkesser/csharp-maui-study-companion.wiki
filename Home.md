@@ -11,6 +11,7 @@ Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstri
 | Produkt und Nutzen verstehen | [Projektvision](Projektvision), [Personas](Personas), [Anwendungsfaelle](Anwendungsfaelle) |
 | Architektur und Umsetzung verstehen | [Systembeschreibung](Systembeschreibung), [Bausteinsicht](Bausteinsicht), [Schnittstellen](Schnittstellen) |
 | Planung und Priorisierung nutzen | [Projektstatus](Projektstatus), [Backlog](Backlog), [Roadmap](Roadmap), [OffeneFragen](OffeneFragen) |
+| Umsetzungsstand und Qualität prüfen | [Implementierungsabgleich](Implementierungsabgleich), [Teststrategie](Teststrategie) |
 | Rückverfolgbarkeit und Konventionen nutzen | [Traceability-Matrix](Traceability-Matrix), [Dokumentationskonventionen](Dokumentationskonventionen) |
 | zielgruppenspezifisch lesen | [Lesepfade](Lesepfade) |
 
@@ -46,6 +47,8 @@ Die App unterstützt Studierende, Lehrende und Mitarbeitende im Hochschulalltag.
 
 ### Planung und Pflege
 - [Projektstatus](Projektstatus)
+- [Implementierungsabgleich](Implementierungsabgleich)
+- [Teststrategie](Teststrategie)
 - [Backlog](Backlog)
 - [Roadmap](Roadmap)
 - [OffeneFragen](OffeneFragen)
