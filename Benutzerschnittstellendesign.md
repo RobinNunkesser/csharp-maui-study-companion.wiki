@@ -1,11 +1,29 @@
 ## Benutzerschnittstellendesign
 
+Die folgenden Mockups sind bewusst als **textuelle Low-Fidelity-Wireframes** direkt im Markdown gepflegt. Dadurch bleiben sie für GitHub Wikis gut lesbar, diffbar und ohne zusätzliche Render-Werkzeuge bearbeitbar.
+
 ### SCR01 Veranstaltungen (Von: Tabs, Nach: Tabs)
 
 Darstellung des Veranstaltungen des Semesters gruppiert nach regulär
 geplantem Semester.
 
-<img src="images/uml/scr1.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| Veranstaltungen                         [Suchen] |
+|--------------------------------------------------|
+| Suchfeld: Suchbegriff                            |
+|--------------------------------------------------|
+| 3. Semester                                      |
+| Betriebssysteme VL                               |
+| Hörsaal HAM 5 (Nunkesser) · Mi 10:30             |
+|--------------------------------------------------|
+| 7. Semester                                      |
+| Advanced App Development VL                      |
+| H4.3-E00-110 (Nunkesser) · Mo 08:30              |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Element       | Anmerkung                         |
 |---------------|-----------------------------------|
@@ -22,7 +40,29 @@ Darstellung des Mensaplans des aktuellen Tages. Links kann ein Bild des
 Essens integriert werden, rechts Piktogramme z.B. für vegetarisch,
 vegan, halal, etc. 
 
-<img src="images/uml/scr2.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| Mensa                                            |
+|--------------------------------------------------|
+| Essen                                            |
+| [Bild] Big Veggie Burger                  >      |
+|        2,80 €                                    |
+|--------------------------------------------------|
+| Suppen                                           |
+| [Bild] Kichererbsensuppe mit Nudeln       >      |
+|        1,80 €                                    |
+|--------------------------------------------------|
+| Beilagen                                         |
+| [Bild] Kartoffelgnocchi                   >      |
+|        0,60 €                                    |
+|--------------------------------------------------|
+| Desserts                                         |
+| [Bild] Schokopudding                      >      |
+|        1,20 €                                    |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Fehlersituation | Ergebnis                            |
 |-----------------|-------------------------------------|
@@ -41,7 +81,20 @@ vegan, halal, etc. 
 Zentrale Darstellung der aktuellen Quizfrage. Möglichkeit zur
 Beantwortung, zum Überspringen oder zum Statistikaufruf.
 
-<img src="images/uml/scr3.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| Quiz                                       [i]   |
+|--------------------------------------------------|
+|                                                  |
+|                  Fragetext                        |
+|                                                  |
+|                                                  |
+| [Falsch]                          [Wahr]          |
+| [Überspringen]                                     |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Element             | Anmerkung                              |
 |---------------------|----------------------------------------|
@@ -59,7 +112,21 @@ Beantwortung, zum Überspringen oder zum Statistikaufruf.
 
 Anzeige einer Liste von Professoren.
 
-<img src="images/uml/scr4.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| Professoren                              [Suchen] |
+|--------------------------------------------------|
+| Prof. Dr. Bernasconi                     >        |
+| Mobile Computing                                  |
+|--------------------------------------------------|
+| Prof. Dr. Moriarty                       >        |
+| Mathematik                                        |
+|--------------------------------------------------|
+| ...                                              |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Element       | Anmerkung                                                                    |
 |---------------|------------------------------------------------------------------------------|
@@ -83,7 +150,21 @@ in der Settings App. Einstellmöglichkeiten für
 Die konkreten Einstellmöglichkeiten hängen von der Hochschule ab, für
 die die App erstellt wird.
 
-<img src="images/uml/scr5.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| Einstellungen                                    |
+|--------------------------------------------------|
+| Statusgruppe                             >        |
+|--------------------------------------------------|
+| Allergene                                >        |
+|--------------------------------------------------|
+| Zusatzstoffe                             >        |
+|--------------------------------------------------|
+| Studiengang                              >        |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Element      | Anmerkung                                           |
 |--------------|-----------------------------------------------------|
@@ -103,7 +184,21 @@ die die App erstellt wird.
 
 Darstellung von Statistiken.
 
-<img src="images/uml/scr6.svg" style="width:40.0%" />
+```text
++--------------------------------------------------+
+| < Zurück  Statistik                              |
+|--------------------------------------------------|
+| Bearbeitete Fragen                    10          |
+|--------------------------------------------------|
+| Richtig beantwortet                    7          |
+|--------------------------------------------------|
+| Falsch beantwortet                     1          |
+|--------------------------------------------------|
+| Übersprungen                           2          |
+|--------------------------------------------------|
+| Kurse | Mensa | Quiz | Profs | Einstellungen     |
++--------------------------------------------------+
+```
 
 | Schlüssel     | de                  | en                 |
 |---------------|---------------------|--------------------|
