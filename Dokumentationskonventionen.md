@@ -62,7 +62,6 @@ Empfehlung für dieses Wiki:
 
 - Vor einer Abgabe müssen projektspezifisch **alle Beispielinhalte ersetzt** werden.
 - Die Seitenstruktur darf übernommen werden; Inhalte und Entscheidungen müssen **neu und passend zum eigenen Projekt** formuliert werden.
-- Für die Übernahme in ein neues Projekt sollten insbesondere [Anleitung](Anleitung) und [Abgabecheckliste](Abgabecheckliste) verwendet werden.
 
 ## 9. Schreib- und Linkkonventionen
 

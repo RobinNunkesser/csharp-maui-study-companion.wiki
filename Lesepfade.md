@@ -39,14 +39,11 @@ Diese Seite bündelt empfohlene **Einstiegsreihenfolgen** für unterschiedliche 
 12. [Schnittstellen](Schnittstellen)
 13. [Traceability-Matrix](Traceability-Matrix)
 
-## Für Lehrveranstaltungen und Vorlagen-Nutzung
+## Für didaktische Erläuterungen
 
 1. [Home](Home)
-2. [Anleitung](Anleitung)
-3. [Vorlagen](Vorlagen)
-4. [Abgabecheckliste](Abgabecheckliste)
-5. [Erläuterungen](_Home)
-6. thematisch passende `_*.md`-Seiten
+2. [Erläuterungen](_Home)
+3. thematisch passende `_*.md`-Seiten
 
 ## Kurzregel
 

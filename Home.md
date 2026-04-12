@@ -1,7 +1,6 @@
 # Study Companion Wiki
 
-Dieses Wiki dokumentiert das Konzept der **ISD Companion App**. Gleichzeitig dient es als Vorlage für Lehrveranstaltungen zum Buch [„App-Entwicklung für Mobile und Desktop
-”](https://link.springer.com/book/10.1007/978-3-662-67476-5).
+Dieses Wiki dokumentiert das Konzept der **ISD Companion App**.
 
 Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstrich** als **kanonische Projektdokumentation**. Ergänzende didaktische Hinweise finden sich unter [Erläuterungen](_Home).
 
@@ -14,7 +13,6 @@ Für die Projektarbeit und Planung gelten die Seiten **ohne führenden Unterstri
 | Planung und Priorisierung nutzen | [Projektstatus](Projektstatus), [Backlog](Backlog), [Roadmap](Roadmap), [OffeneFragen](OffeneFragen) |
 | Umsetzungsstand und Qualität prüfen | [Implementierungsabgleich](Implementierungsabgleich), [Teststrategie](Teststrategie) |
 | Rückverfolgbarkeit und Konventionen nutzen | [Traceability-Matrix](Traceability-Matrix), [Dokumentationskonventionen](Dokumentationskonventionen) |
-| Für die Vorlagen-Nutzung in der Lehre | [Anleitung](Anleitung), [Vorlagen](Vorlagen), [Abgabecheckliste](Abgabecheckliste) |
 | zielgruppenspezifisch lesen | [Lesepfade](Lesepfade) |
 
 ## Projekt auf einen Blick
@@ -55,9 +53,6 @@ Die App unterstützt Studierende, Lehrende und Mitarbeitende im Hochschulalltag.
 - [Roadmap](Roadmap)
 - [OffeneFragen](OffeneFragen)
 - [Lesepfade](Lesepfade)
-- [Anleitung](Anleitung)
-- [Vorlagen](Vorlagen)
-- [Abgabecheckliste](Abgabecheckliste)
 - [Traceability-Matrix](Traceability-Matrix)
 - [Dokumentationskonventionen](Dokumentationskonventionen)
 - [Glossar](Glossar)
