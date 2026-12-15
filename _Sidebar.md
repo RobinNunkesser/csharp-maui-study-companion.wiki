@@ -1,18 +1,12 @@
-### Einstieg
-- [Home](Home)
-- [Lesepfade](Lesepfade)
-- [Projektstatus](Projektstatus)
-- [Implementierungsabgleich](Implementierungsabgleich)
-- [Teststrategie](Teststrategie)
-- [Backlog](Backlog)
-- [Roadmap](Roadmap)
-- [OffeneFragen](OffeneFragen)
-- [Traceability-Matrix](Traceability-Matrix)
-- [Dokumentationskonventionen](Dokumentationskonventionen)
+# Navigation
 
-### Kanonische Projektdokumentation
-#### Produkt und Anforderungen
+## Einstieg
+
+- [Startseite](Home)
 - [Projektvision](Projektvision)
+
+## Produkt und Anforderungen
+
 - [Personas](Personas)
 - [Randbedingungen](Randbedingungen)
 - [Kontext](Kontext)
@@ -30,7 +24,8 @@
 - [Qualitätsanforderungen](Qualitaetsanforderungen)
 - [Detaillierte Abläufe](DetaillierteAblaeufe)
 
-#### Architektur und UX
+## Architektur und UX
+
 - [Systembeschreibung](Systembeschreibung)
 - [Interne und externe Schnittstellen](Schnittstellen)
 - [Bausteinsicht](Bausteinsicht)
@@ -49,9 +44,3 @@
 - [ADR](ADR)
 - [Glossar](Glossar)
 
-### Erläuterungen / Lehrbezug
-- [Einstieg und Hinweise](_Home)
-- [Projektvision erläutert](_Projektvision)
-- [Anforderungen erläutert](_Anforderungen)
-- [Entwurfsentscheidungen erläutert](_ADR)
-- weitere `_*.md`-Seiten als didaktische Ergänzung
